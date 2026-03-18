@@ -1,0 +1,3319 @@
+Prologue 0Jean-Louis Migot
+
+Jamais arrière
+
+telle était la devise
+
+que je lisais tous les jours
+
+sur le fronton d’un établissement scolaire de ma ville.
+
+Mais il n’est plus…
+
+Cependant ce peut être aussi la devise de ce livre,
+
+Qui se veut une lecture toujours en avant vers la connaissance d’un inconnu impalpable ondulant dont l’approche
+peut se faire par niveaux d’énergies intellectuelles.
+
+Ondulatoire, quantique
+
+Tels sont aussi les leitmotivs de ce livre
+
+Qui de ces deux visions en apparence contradictoires
+
+Tentent une approche et une maîtrise de la réactivité en Chimie Organique.
+
+Prologue 1Jean-Louis Migot
+
+La chimie organique est la chimie des composés venant du vivant. Pourquoi cette association : organique-vivant ?
+
+Peu après le big bang, il y eut l’apparition du méthane, une des molécules à l’origine de la vie. Puis le temps faisant
+son œuvre ainsi que d’autres facteurs physiques, une dynamique apparut et donna naissance à un enchaînement de
+mutations pour en arriver à ce que des structures plus compliquées fissent leur apparition : les organismes vivants.
+
+La deuxième partie s’intéresse à la composition de ces derniers ; elle révèle la présence d’éléments qui forment un
+club relativement restreint et qui ont chacun leur histoire et leurs jumeaux.
+
+La troisième partie est en fait un plongeon dans le monde du nanomètre. En effet c’est à cet ordre d’échelle que
+s’explore le maillon central de cet univers qu’est l’atome de carbone. Il n’est pas seul mais il apparaît comme étant
+le maître de ce monde. La cohabitation nécessite l’étude de sa structure intime atomique, afin de mieux comprendre
+la manière dont il va s’entourer, tout en restant dans les limites des divers partenaires impliqués. Cet examen
+minutieux va être fait non pas en utilisant divers grossissements mais différentes visions. La comparaison peut être
+faite avec une œuvre musicale où si la partition est la même, l’interprétation diffère selon l’interprète. Ici ce ne sont
+pas des interprétations différentes dont il s’agit mais de regards différents initialement mais qui convergent finalement.
+De cet aboutissement en ressort une carte d’identité de l’atome qui permet d’entrevoir ou pas une cohabitation
+possible avec ses congénères.
+
+La quatrième partie aborde le comportement de ces atomes en colonie. Cela donne la molécule allant ici jusqu’à
+des structures plus évoluées possédant des chaînes dites carbonées. Les combinaisons sont précises et délicates à
+manipuler, les interdits existent. Elles sont aussi nombreuses et peuvent subir des extensions aussi bien linéaires que
+spatiales. Bien évidemment l’examen de ces chaînes carbonées n’exclue pas l’inclusion ou le voisinage d’autres
+atomes dans ou sur celles-ci.
+
+La cinquième partie met en évidence que le passage d’une molécule carbonée vers une autre, en s’aidant d’une autre
+molécule organique ou pas, dépend alors des propriétés électroniques de toutes ces molécules présentes. Ces
+propriétés électroniques présentes in situ ou se développant ex situ ou ex nihilo (ou d’un peu plus que rien mais
+guère plus !) vont être la clé de ce rite de passage qu’est la réaction chimique. L’examen approfondi des propriétés
+
+électroniques des partenaires initiaux, quels qu’ils soient, permet la prévision du résultat final, et aussi de quantifier
+son succès
+
+La sixième partie, après les explications toutes statiques précédentes et en particulier l’interprétation électronique,
+analyse cette transition chimique permettant par la suite d’extrapoler sur d’autres réactions chimiques. La réaction
+chimique, communément appelé synthèse, entre ces molécules carbonées se fait soit d’elle-même, soit avec la
+contribution d’autre(s) molécule(s) carbonée(s) ou pas (il est question alors de réactifs), soit avec l’aide de
+molécule(s) très souvent non carbonée(s) (il est question alors de catalyseur). Quoiqu’il en soit, une classification se
+fait et il en ressort quatre catégories qui sont l’addition, l’élimination, la substitution et la transposition. L
+expérimentation apporte le soutien aux précédentes explications en permettant d’envisager quelques cas de figures.
+L’étude d’un d’entre eux réclame une réflexion post-expérimentale théorique nécessaire dans l’analyse de la pratique
+expérimentale pour mener vers un succès. Et maintenant à votre blouse !
+
+2. État des lieuxJean-Louis Migot2.1 Prologue 2
+
+« La deuxième partie s’intéresse à la composition de ces derniers (ndla : les organismes vivants) ; elle révèle la
+présence d’éléments qui forment un club relativement restreint et qui ont chacun leur histoire et leurs jumeaux. »
+
+L’analyse centésimale est une méthode d’investigation quantitative et qualitative permettant d’identifier les éléments
+présents dans une substance chimique pure ainsi que leurs pourcentages respectifs. Voilà une méthode de travail
+rigoureuse pour débuter une approche théorique sur la chimie organique électronique. Les faits ! Que nous dit-elle ?
+Que les molécules organiques (qui sont la trame des organismes vivants) contiennent toutes l’élément carbone (tiens
+donc !) et l’élément hydrogène et qu’accessoirement d’autres éléments se manifestent, mais pas tous. Il y a donc des
+affinités intenses et particulières entre ces quelques éléments, qui ne représentent qu’à peu près 1 % de la
+classification périodique des éléments.
+
+2.2 Le carbone
+
+L’élément carbone (Kohlenstoff en allemand ou carbon en anglais), dont le symbole est C, est connu depuis fors
+longtemps. Il a un numéro atomique de 6.
+
+Rappelons que le numéro atomique symbolisé par la lettre Z donne le classement dans la classification périodique
+des éléments, mais aussi le nombre de protons du noyau atomique et surtout le nombre d’électron(s).
+
+Il en existe principalement trois isotopes.
+
+Rappelons que des isotopes sont des atomes ayant le même numéro atomique Z mais se différenciant par le nombre
+de masse A. Les isotopes constituent l’élément.
+
+Rappelons que le nombre de masse symbolisé par la lettre A donne le nombre de nucléons, particules présentes
+dans le noyau atomique. Ce dernier se rapporte à la structure du noyau atomique exclusivement car les nucléons sont
+les protons et les neutrons.
+
+Ces trois isotopes sont :
+
+le carbone 12 (A = 12) d’abondance 98.9 % (pourcentage sur terre),
+le carbone 13 (a = 13 et 1.10 %),
+le carbone 14 (A = 14 et d’abondance inférieure à 0.1 % : isotope radioactif à l’état naturel et dont la période de
+
+demi-vie de 5 715 années).
+2.3 Les autres éléments
+
+Ils ne sont pas si nombreux que cela. Par ordre alphabétique, il y a :
+
+L’élément azote, de symbole N (comme nitrogenium en latin ou nitrogen en anglais et Stickstoff en allemand) de
+
+numéro atomique Z = 7. avec comme principaux isotopes l’azote de nombre de masse 14 (A = 14, abondance
+
+99.63 %) et l’azote 15 (A = 15 et 0.37 %).
+Cet élément a été découvert par Rutherford (1772), Cavendish et Scheele, mais le nom français a été donné par
+Lavoisier (1779).
+
+L’élément brome de symbole Br (bromine en anglais et Brom en allemand) ayant pour numéro atomique Z = 35 a
+été découvert par Lôwig et Balard en 1825-1826. Il a comme isotopes principaux le brome 79 (A = 79 et 50.69 %)
+et le brome 81 (A = 81 et 49.31 %), ce qui donne en moyenne 80 g.mol–1 comme masse molaire atomique pour
+l’atome de brome.
+
+L’élément chlore de symbole Cl (chlorine en anglais et Chlor en allemand) avec Z = 17 a été découvert par
+Scheele en 1774 puis Davy en 1809. Il a deux isotopes majoritaires le chlore 35 (75.77 %) et le chlore 37 (24.23
+%), ce qui donne en moyenne 35.5 g.mol–1 comme masse molaire atomique pour l’atome de chlore.
+
+L’élément fluor F (fluorine en anglais) avec Z = 9 a été isolé par Moissan en 1886, après les travaux de Scheele
+
+en 1771 et bien d’autres chercheurs. Il a comme isotope principal le fluor 19 (« 100 %).
+Ces trois derniers éléments : le brome, le chlore et le fluor appartiennent à la classe des halogènes symbolisés en
+général par la lettre X (comme l’élément iode).
+
+L’élément hydrogène H avec Z = 1 (hydrogen en anglais et Wasserstoff en allemand) a été découvert en 1766 par
+
+Cavendish et ainsi nommé par Lavoisier en 1783. Il a trois isotopes principaux l’hydrogène 1 (99.985 %) et
+l’hydrogène 2 ou deutérium (0.015 %). Il y a aussi l’hydrogène 3 ou tritium (< 0.01 % — période de demi-vie de
+12.32 années). L’atome d’hydrogène peut former avec des métaux l’ion hydrure H-.
+
+L’élément iode (iodine en anglais ou Jod en allemand) de Z = 53 a été découvert par Courtois en 1811 et nommé
+
+ainsi par Gay-Lussac en 1814. Il a comme isotope principal l’iode 127 (100 %). C’est aussi un halogène comme
+d’ailleurs le cinquième et dernier élément de la colonne l’astate.
+
+L’élément oxygène O (oxygen en anglais et Sauerstoff en allemand) de Z = 8 a été découvert en 1773 par
+Scheele et en 1774 par Priestley et nommé ainsi par Lavoisier en 1777. Il a comme principaux isotopes l’oxygène
+16 (99.76 %), l’oxygène 17 (0.04 %) et l’oxygène 18 (0.20 %).
+
+L’élément phosphore P (phosphorus en anglais et Phosphor en allemand) de Z = 15 a été découvert par Brand en
+
+1669, avec comme isotope principal le phosphore 31 (100 %).
+
+L’élément soufre S (sulfur en anglais et Schwefel en allemand) de Z = 16 a été reconnu comme élément en 1777
+par Lavoisier. Il a quatre isotopes principaux le soufre 32 (95.02 %), le soufre 33 (0.75 %), le soufre 34 (4.21 %) et
+le soufre 36 (0.02 %).
+
+D’autres éléments peuvent intervenir mais de manière plus épisodique comme le potassium, le sodium…
+
+Les éléments brome, chlore, fluor et iode sont dans la même colonne de la classification périodique des éléments et
+ont donc des comportements chimiques proches. De même pour les éléments oxygène et soufre, ainsi que les
+éléments azote et phosphore.2.4 Conclusion
+
+En observant le tableau périodique des éléments (tableau 2.1), la principale constatation est que l’atome de carbone
+se lie principalement à des atomes situés dans son entourage, et pour être plus précis dans la partie de droite de ce
+tableau.
+
+Deux classes peuvent être définies par rapport aux composés organiques où interviennent ces atomes.
+
+Majoritairement, il y a ceux (ou plutôt celui) ayant un numéro atomique inférieur au sien (qui est de Z = 6) comme
+l’atome d’hydrogène (Z = 1) et ceux ayant un numéro atomique légèrement supérieur comme les atomes d’azote (Z
+= 7), et d’oxygène (Z = 8). L’atome de carbone a donc des liens quantitativement fréquents avec les atomes
+proches voisins dans un grand nombre de molécules organiques et aussi avec l’atome d’hydrogène qui est son
+principal partenaire.
+
+Tableau 2.1 Quelques éléments intervenant dans la chimie de l’atome de carbone
+
+Il ressort de cette vision que l’atome de carbone peut se lier avec ses atomes voisins ou lui-même sans effort puisque
+les différences existent mais ne sont pas divergentes. Quant à l’attirance avec l’atome d’hydrogène elle semble moins
+évidente après ce premier regard, ses conditions vont apparaître plus rudes mais non insurmontables.
+
+Minoritairement, il faut tenir compte des atomes de fluor (Z = 9), de phosphore (Z = 15), de soufre (Z = 16) et de
+
+chlore (Z = 17), de brome (Z = 35), d’iode (Z = 53)… Les liens existent mais l’éloignement croissant par rapport à
+la classification périodique des éléments explique leur rareté.
+
+2.5 Fil rouge (i)
+
+En 1809 Goethe a parlé de fil rouge à propos de cordages de la flotte royale, étant symbole d’appartenance ou de
+cohérence.
+
+Ici le fil rouge est la trame d’une démarche de recherche scientifique à savoir observer, comprendre et agir. Tout se
+fait à partir d’un thème donné mais tout en respectant la logique, donc la progression de chaque partie.
+
+En 1912, le prix Nobel de Chimie fut attribué à Victor Grignard pour la raison suivante : for the discovery of the
+so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry.
+
+Voilà le point de départ du fil rouge. Le but est d’approfondir au maximum le pourquoi de la remise de ce grand
+Prix.
+
+Les mots-clés apparaissant dans cette courte présentation sont l’expression anglaise the so-called Grignard
+reagent. Peu de chimistes ont vu leur nom associé à une famille de composés chimiques.
+
+En traduisant cela donne les réactifs de Grignard, appellés communément en France les organomagnésiens. Point de
+Grignard dans le nom ! En épluchant ce terme, il est décomposable en organique ce qui concerne notre propos et
+magnésien de magnésium.
+
+Alors pour entamer ce fil rouge, intéressons-nous à ce magnésium qui intervient tout de même dans l’intitulé d’un Prix
+Nobel… L’élément magnésium de symbole Mg de numéro atomique Z égal à 12 a été découvert par Black en 1755
+et isolé par Davy en 1808.
+
+Il a trois isotopes principaux le magnésium 24 (78.99 %), le magnésium 25 (10.00 %) et le magnésium 26 (11.01) ;
+ce qui donne en moyenne 24.3 g.mol–1 comme masse molaire atomique.
+
+C’est un métal gris-blanc extrêmement léger et relativement inflammable appartenant à la famille des alcalino-terreux
+comme l’élément calcium.
+
+Alors quel rapport avec la chimie organique ? Affaire à suivre…
+
+2.6 Épilogue 2 – Réflexion sur le carbone
+
+Il peut apparaître frustrant pour le carbone de ne pas avoir son propre découvreur comme la plupart des autres
+atomes incriminés. En effet ces derniers ont leur père et ont donc une histoire ou même plusieurs, puisque certains
+ont vu le jour dans plusieurs endroits quasiment à la même époque.
+
+Pour le carbone point de tout cela, il remonte à l’origine des temps et ne peut-on pas dire tout compte fait qu’il est la
+meilleure conquête de l’homme pour sa survie, sa vie et son essor.
+
+La conquête du feu, né de la combustion du carbone, a assurée la survie aux débuts de notre ancêtre. Puis pour des
+temps plus récents elle participe à sa vie de tous les jours, à ses combats pour exister face à lui-même ou à une
+nature soi-disant hostile, à son évolution dans les sciences et techniques. Et même à sa propre échelle n’est-elle pas
+souvent sa dernière intervention ?
+
+Bref le carbone est un compagnon présent dans l’inconscient de la vie, il n’a pas besoin de carte d’identité comme
+ses congénères puisqu’il est en conclusion l’Identité même !
+
+3. De l’élément à l’atomeJean-Louis Migot3.1 Prologue 3
+
+La troisième partie est en fait un plongeon dans le monde du nanometre. En effet c’est à cet ordre d’échelle
+
+La troisième partie est en fait un plongeon dans le monde du nanometre. En effet c’est à cet ordre d’échelle
+que s’explore le maillon central de cet univers qu’est l’atome de carbone. Il n’est pas seul mais il apparaît
+comme étant le maître de ce monde. La cohabitation nécessite l’étude de sa structure intime atomique, afin
+de mieux comprendre la manière dont il va s’entourer, tout en restant dans les limites des divers partenaires
+impliqués. Cet examen minutieux va être fait non pas en utilisant divers grossissements mais différentes
+visions. La comparaison peut être fait avec une œuvre musicale où si la partition est la même,
+l’interprétation diffère selon l’interprète. Ici ce ne sont pas des interprétations différentes dont il s’agit mais
+de regards différents initialement mais qui convergent finalement. De cet aboutissement en ressort une carte
+d’identité de l’atome qui permet d’entrevoir ou pas une cohabitation possible avec ses congénères.
+
+L’investigation au niveau de l’atome apparaît comme moins expérimentale au sens strict du terme. Sa progression,
+d’ailleurs plus récente que les dates évoquées précédemment, a nécessité l’usage de l’outil mathématique et aussi de
+méthodes propres à la physique. Par conséquent la connaissance approfondie de l’atome, nécessaire, relève plus de
+la réflexion théorique que de la manipulation. Cet approfondissement va se révéler dès le début très restrictif puisque
+seule la partie dynamique de l’atome, à savoir les électrons, va jouer un grand rôle dans ce qui va suivre. Ce qui
+revient à dire que le noyau n’est pas concerné dans la mesure où les énergies mises en jeu n’ont aucune chance de
+l’effleurer. Et c’est tant mieux ! La compréhension de l’organisation des électrons suffit bien à sa peine vu la
+complexe richesse de leur univers.
+
+3.2 La répartition particulaire
+
+L’atome est donc constitué d’un noyau et d’un ou plusieurs électron(s). C’est un regard purement analytique pour le
+moment. Ce noyau contient lui-même proton(s) (chargé(s) positivement) et neutron(s).
+
+Prenons comme point de départ le modèle planétaire de Rutherford de 1911 ; il y a un noyau chargé positivement
+autour duquel gravitent des électrons chargés négativement dans le vide.
+
+Figure 3.1
+
+Cependant rien n’est précisé sur la manière dont sont répartis les électrons (chargés négativement). Sont-ils en bloc
+ou disposés de manière aléatoire ? (figure 3.1)
+
+C’est peu de temps après, en 1913, qu’apparaît le modèle de Bohr ; les électrons parcourent des orbites circulaires
+ou couches électroniques. Pourquoi le terme couches électroniques ? De même qu’en géologie une couche est une
+épaisseur du sous-sol de même âge, ici les couches électroniques ont chacune leur propre énergie, différente de
+celles des autres. Il est question alors de quantification…
+
+Arrêtons-nous là pour revenir aux électrons de manière globale. Comment savoir leur nombre autour d’un noyau
+dans l’atome. Tout cela est résumé par le numéro atomique Z, ce dernier permet de connaître le nombre de protons
+présents dans le noyau de l’atome mais surtout ici le nombre d’électrons gravitant autour de ce noyau, puisque
+l’atome est neutre. Ce nombre d’électrons est indépendant de la composition du noyau de l’atome considéré et
+déterminant pour sa réactivité chimique.
+
+Exemples :
+
+L’élément carbone a deux isotopes majoritaires. L’un possède en son noyau 6 protons et 6 neutrons et
+
+l’autre 6 protons et 7 neutrons. Mais les atomes associés ont 6 électrons.
+
+L’élément azote a deux isotopes majoritaires. L’un possède en son noyau 7protons et 7 neutrons et l’autre
+
+7 protons et 8 neutrons. Mais les atomes associés ont tous 7 électrons.
+
+…
+
+3.3 La mécanique quantique ou les nombres quantiques
+
+Il a été question plus haut de quantification.
+
+L’énergie d’un oscillateur électromagnétique, selon Planck en 1900, ne peut prendre que des valeurs précises ou
+quantifiées, correspondant à des niveaux d’énergie.
+
+Ici l’oscillateur est l’électron qui peut passer d’une couche électronique à une autre et pour assurer ce passage il doit
+recevoir une énergie correspondant à la différence exacte entre celle de la couche initiale E1 et celle de la couche
+finale E2 (figure 3.2).
+
+Figure 3.2
+
+De même pour revenir à son état initial l’électron émet une énergie correspondant à la différence exacte entre celle
+de la couche finale E2 et celle de la couche initiale E1 (figure 3.3).
+
+Figure 3.3
+
+Ces notions expliquent la répartition des électrons par couches électroniques donc par quantification.
+
+Mais sont-ils répartis au hasard sur diverses couches électroniques ?
+
+Ces dernières ou niveaux d’énergie, et donc la répartition des électrons, sont déterminé(e)s à partir de quatre
+nombres quantiques.
+
+Ces quatre nombres quantiques vont être la carte d’identité de l’électron. Chaque nombre quantique est un entier ou
+un demi-entier marquant l’état du système ou de la situation de l’électron selon une caractéristique bien à lui.
+
+La répartition électronique est définie :
+
+par le nombre quantique principal n, symbolisant la quantification de l’énergie. Ce nombre quantique n, étant un
+
+entier, peut valoir 1, 2, 3… Il sert à définir la couche électronique ; par exemple pour n valant 1 c’est la couche
+électronique K, pour n valant 2 la couche électronique L et ainsi de suite… Le nombre quantique principal n permet
+de prévoir le nombre de sous-couches dans cette même couche électronique. Il permet de faire le lien entre la
+fonction d’onde de la mécanique ondulatoire et la notion d’énergie propre à la mécanique quantique.
+
+parle nombre quantique de moment angulaire orbital quantifié secondaire ou azimutal ou nombre quantique de
+moment dipolaire l. Il est associé à la rotation des électrons par rapport au noyau et montre que pour une même
+couche électronique il y a quantification des sous-couches électroniques (quand elles existent). À ces dernières
+s’associe la notion d’énergies. Mais deux cas sont envisageables ; soient elles sont identiques pour l’atome
+d’hydrogène à un électron ou un atome ou ion hydrogénoïde (à un seul électron dans la couche électronique la plus
+extérieure) et il est question de dégénérescence ; soient elles ont des valeurs proches mais propres à chaque sous-
+couche dans les autres cas, c’est-à-dire les atomes polyélectroniques. Ce nombre quantique, étant aussi un entier,
+peut avoir les valeurs de 0 à n-1. Il a n valeurs et sert à définir les n sous-couches (pour n valant 1, la sous-couche
+électronique est confondue avec la couche électronique).
+
+par le nombre quantique magnétique ou tertiaire ml, symbolisant l’orientation quantifiée du moment angulaire
+précédent. Il prend des valeurs entières tel que ml valant l, l-1, . 0, ., -l. La quantification est associée à celle du
+nombre quantique secondaire ; de plus il a 2l + 1 valeurs servant à définir le nombre de cases quantiques. Ces
+dernières, définies qualitativement par le nombre de valeurs de ml, sont quantifiées par rapport au nombre de valeurs
+de l et ne peuvent que contenir chacune deux électrons, et encore sous certaines conditions. Les cases quantiques
+pour un même l ont même énergie et sont dites dégénérées. Il s’avère que l et ml dépendent de n.
+
+Exemple :
+
+Pour n valant 2, l peut prendre comme valeurs 0 et 1, alors m¡ vaut dans le premier cas 0 et dans le second
+cas -1, 0 et +1. Cela donne deux sous-couches quantifiées, l’une avec une seule case quantique et l’autre
+avec trois cases quantiques dégénérées. Mais selon la nature de l’atome, rien ne permet d’affirmer pour le
+moment si les deux sous-couches du second cas sont dégénérées.
+
+parle spin de l’électron s valant ½ et le nombre quantique magnétique de spin ms valant + ou -½, associable à un
+
+mouvement de rotation de l’électron sur lui-même. Ce moment angulaire intrinsèque vaut + ½ pour le sens
+trigonométrique de rotation sur lui-même. Il a deux valeurs correspondant à l’occupation de chacune des cases
+quantiques.
+
+Un électron pris isolément a besoin de ses quatre nombres quantiques qui lui sont propres et à lui seul.
+
+Exemple :
+
+Si n égale 3, alors l vaut 0, 1 et 2 et m¡ vaut respectivement 0 ou -1,0 et +1 ou -2,-1, 0-+1, +2. Ce qui donne
+pour le niveau 3, existence de trois sous-couches quantifiées, contenant respectivement 1, 3 et 5 cases
+quantiques, avec pour ces deux derniers cas au minimum une dégénérescence des sous-couches
+électroniques.
+
+Ainsi le quadruplet (3,1, -1, -1/2) est associable à l’électron situé sur la troisième couche (dite M pour n valant 3),
+dans la deuxième sous-couche (l vaut 1), et dans la deuxième moitié de la première case quantique (symbolisée par -
+). Ceci peut être résumé par le tableau 3.4.
+
+Tableau 3.4Electron : ↓n = 1l = 0-m1 = 0-n = 2l = 0-m1 = 0-l = 1—m1 = -1-m1 = 0-m1 = +1-n = 3l = 0-m1 = 0-l =
+1—Im1 = -1-m1 = 0-m1 = +1-l = 2m1 = -2-m1 = -1-m1 = 0-m1 = +1-m1 = +2-
+
+De manière plus générale, le tableau 3.5 résume les conséquences des trois premiers nombres quantiques.
+
+Tableau 3.5n/l/mlnombre de sous-couches/ de cases quantiquesnombre d’électrons pour remplir la sous-
+couchenombre total d’électrons dans les sous-couches1/0/01/1222/0/02/1/-1,0,+12/132683/0/03/1/-
+1,0,+13/2/-2,-1,0,+1,+23/1352610184/0/04/1/-1,0,+14/2/-2,-1,0,+1,+24/3/-3,-2,-
+1,0,+1,+2,+34/135726101432
+3.4 La mécanique ondulatoire ou l’orbitale atomique
+
+Exemple :
+
+La quantification de l’énergie révèle un aspect statique du ou des électron(s). Leur répartition reste à préciser mais il
+apparaît notable de retenir qu’il est question de niveaux d’énergie, de couches électroniques et de sous-couches
+électroniques, notions indispensables et récurrentes qui vont apparaître sous une autre forme que figée.
+
+Un aperçu grossier de la cohabitation des atomes entre eux laisse supposer un mouvement, qui reste à préciser, des
+électrons entre eux.
+
+Qui fait quoi ?
+
+Le fait d’assimiler l’électron à une onde introduit cette notion de déplacement donc d’occupation spatiale.
+Déplacement d’énergie et non de matière, rappelons-le ! C’est l’aspect dynamique.
+
+Il est donc question de présence de l’électron dans certaines régions de l’espace. Cette présence a été formalisée en
+1926 par Schrôdinger sous la forme de la répartition électronique ou fonction d’onde, symbolisée par la lettre ψ,
+exprimée par rapport à des coordonnées spatiales x, y et z et du temps t.
+
+C’est la version floue de la trajectoire. Pourquoi ? Le ou les électron(s) étant toujours en mouvement, et ce dans
+l’espace, il va s’avérer difficile de déterminer avec précision leur(s) position(s), d’où la notion de nuage électronique
+qui va s’imposer à la place d’orbites circulaires. En revanche la notion de niveaux d’énergie n’est pas du tout
+incompatible avec celle de fonction d’onde.
+
+En fait cette fonction d’onde est solution de l’équation de Schrôdinger (figures 3.6 et 3.7), équation différentielle du
+second ordre où interviennent d’une part ψ et d’autre part \partial^2 \psi / d x^2, \partial^2 \psi / d y^2 et \partial^2
+
+\psi / d z^2 sous la forme du lagrangien.
+
+Figure 3.6Figure 3.7
+
+Comment?
+
+En fait cette dernière admet plusieurs solutions et concrètement chacune d’entre elles correspond à une orbitale
+atomique. Cette multiplicité des solutions est une autre vision de la quantification de l’énergie de l’atome, notion que
+justifie la multiplicité des électrons, ceux-ci nécessitant l’existence de plusieurs orbitales atomiques. Ces dernières au
+sein de l’atome sont inertes les unes des autres, c’est-à-dire qu’elles n’interfèrent pas entre elles. Mais, en anticipant
+sur la création de la liaison chimique, sachant qu’une fonction d’onde a des zones d’amplitude positives et d’autres
+négatives, il peut y avoir interférence entre fonctions d’onde présentes dans la même région spatiale. Celle-ci peut
+alors être soit constructive, soit destructrice.
+
+Constructive si deux zones positives s’additionnent et de même pour les zones négatives. Destructrice si inversement
+une zone positive interfère avec une zone négative.
+
+Voici trois exemples d’orbitales atomiques (figure 3.8) : un lobe (en gris) correspond à la fonction d’onde positive,
+un lobe (en blanc) la partie négative et au centre le plan nodal ou nœud où la fonction d’onde est nulle.
+
+figure 3.8
+
+Où ?
+
+Revenons à l’orbitale atomique. Où se situe l’électron dans tout cela ?
+
+Le postulat de Born de 1926 stipule que la probabilité de présence de l’électron en un point de l’espace est
+proportionnelle à Ψ 2, densité de probabilité de présence. Ce qui revient à dire que là où Ψ 2 est grand, la présence
+de l’électron est plus que probable.
+
+Tout n’est pas parfait. Il a été question plus haut de version floue.
+
+En effet le principe d’incertitude dit d’Heisenberg (en 1927) affirme qu’il est impossible de connaître simultanément
+vitesse et position de l’électron, surtout s’il s’agit de particule de masse très faible. Le produit d’incertitude Ax. Av
+est inversement proportionnel à la masse, c’est-à-dire que le produit de l’incertitude sur la position par l’incertitude
+sur la vitesse est grand puisque la masse de la particule est très faible. Donc si la position est connue (incertitude
+alors faible), la vitesse est difficile à déterminer (incertitude très élevée) et inversement.
+
+Il n’y a donc pas de trajectoire définie mais un nuage électronique représenté par une orbitale atomique.
+
+C’est dans ce nuage électronique que se situe(nt) le (ou les) électron(s) concerné(s), maximum deux.
+
+Quand?
+
+Tout dépend des nombres quantiques n, l et ml. En substituant les coordonnées cartésiennes x, y, z par des
+coordonnées sphériques (figure 3.9 : radiale : ρ et angulaires : Φ et θ), la signification des nombres quantiques
+s’éclaircit en faisant le lien entre la mécanique quantique et la mécanique ondulatoire :
+
+figure 3.9
+
+n, le nombre quantique principal, est uniquement fonction de ρ, distance du centre du noyau à la position choisie ici
+
+M. n définit le niveau d’énergie (mécanique quantique) car l’énergie du niveau n est proportionnelle au carré du
+nombre quantique n) et le volume de l’orbitale atomique (mécanique ondulatoire),
+
+l, le nombre quantique secondaire est fonction de ρ, Φ et θ. Il permet de préciser le niveau d’énergie affecté aux
+
+sous-couches (mécanique quantique) et la forme de l’orbitale atomique (mécanique ondulatoire),
+
+ml, le nombre quantique tertiaire est fonction de Φ et θ. Il caractérise et le nombre de cases quantiques
+
+(mécanique quantique) et l’orientation spatiale de l’orbitale atomique (mécanique ondulatoire). m1 peut être positif ou
+négatif, selon le sens de rotation de l’électron par rapport au centre du noyau.
+3.5 L’occupation spatiale Tableau 3.10En conclusion (tableau 3.10) :Liens entre
+mécanique…QuantiqueOndulatoirenNiveau d’énergieVolumelSous-niveauxFormem1Cases quantiquesOrientation
+spatiale
+
+L’occupation spatiale est liée au nombre quantique principal n pour le volume de toutes les orbitales atomiques et si n
+augmente, alors le rayon qui peut être qualifié d’atomique augmente.
+
+Exemples :
+
+si n = 1 alors l = 0 et ml = 0, ce qui donne une seule orbitale atomique disponible,
+si n = 2, alors l = 0 et 1 et m1 = 0 ou -1, 0, 1, ce qui donne quatre orbitales atomiques disponibles,
+si n = 3 alors l = 0, 1 et 2 et m1 = 0 ou -1, 0, 1 ou -2, -1, 0, 1, 2, ce qui donne 9 orbitales atomiques
+
+disponibles.
+
+Par conséquent pour une augmentation de n, le volume de l’atome augmente, étant donné le nombre d’orbitales
+atomiques croissants. Cette approximation se confirme si une comparaison est faite en l’atome d’hydrogène avec un
+seul électron pour un rayon de 130 pm (1pm = 10-12 m) et l’atome de carbone avec ses six électrons et un rayon de
+165 pm. Mais ce n’est qu’une simplification du problème et il y a des exceptions.
+
+En général, il y a n2 orbitales pour n. Rappelons que les orbitales atomiques de même n appartiennent à la même
+couche électronique. Si elles ont le même l, alors elles ont même énergie et sont dites dégénérées et peuvent être
+réparties en sous-couches définies à partir de l, une sous-couche pour 2l+1 orbitales.
+
+Exemples :
+
+n = 1 et l = 0 : une seule orbitale sur une seule couche,
+n = 2 : quatre orbitales en deux sous-couches : une avec une orbitale atomique (n = 2, l = 0 et m1 = 0) et
+
+l’autre avec trois orbitales atomiques (n=2, l = 1 et m1 = -1, 0 et 1).
+
+n = 3 : neuf orbitales en trois sous-couches : une avec une orbitale atomique (n = 3, l = 0 et m1 = 0), une
+avec trois orbitales atomiques (n = 3, l = 1 et m1 = -1, 0 et 1) et une avec cinq orbitales atomiques (n =2, l =
+2 et m1 = -2, -1, 0, 1 et 2).
+3.6 Les grands principes
+
+Tous les outils sont là pour distribuer le ou les électron(s) avec méthode ; il n’est pas question de désordre mais
+d’organisation. Ce qu’il manque maintenant ce sont les liens entre les outils et les matériaux. Pour faire une
+comparaison simpliste, une truelle c’est déjà ça, des briques en plus c’est bien, mais du ciment et une technique
+appropriée c’est encore mieux ; ces trois ingrédients vont faire en sorte que l’édifice soit stable.
+
+3.6.1 Principe de construction n° 1
+
+Ou Aufbauprinzip Nummer 1. Selon la règle de Klechkowski (figure 3.11) de 1962 ou de Madelung de 1936,
+l’ordre d’occupation des orbitales atomiques est dans un premier temps selon le nombre quantique principal n
+croissant, puis dans un second temps selon le nombre quantique de moment angulaire orbitale secondaire. Cela
+revient à raisonner selon l’expression n + l qui est croissante par rapport à la progression du remplissage.
+
+Figure 3.11
+
+Ce schéma montre une anomalie en cas d’égalité pour n + l, c’est le plus petit n qui l’emporte. Ainsi pour n = 3, il y a
+compétition entre les couples (n, l) = (2,1) et (3,0) ; c’est le premier couple qui va se remplir avant.
+
+Cela revient à dire que l’ordre d’occupation des orbitales est 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. justifié aussi par le
+
+blindage et confirme le fait que les sous-couches pour un même nombre quantique secondaire ne soient pas
+dégénérées.
+
+Exemples :
+
+si n = 1 et l = 0, une seule solution.
+si n = 2 : tout d’abord n = 1 et l = 0 (n + l = 1), puis n = 2 et l = 0 (n + l = 2) et enfin n = 2 et l = 1 (n +1
+
+= 3).
+
+si n = 3 : tout d’abord pour n = 1 et l = 0 (n+ l = 0), puis n = 2 et l = 0 (n + l = 2) et enfin n = 2 et l = 1
+(n + l = 3), puis n = 3 et l = 0 (n + l = 3), ensuite n = 3 et l = (n + l = 4) et enfin n = 3 et l =2 (n +1 = 5).
+3.6.2 Principe de construction n°2
+
+Ou Aufbauprinzip Nummer 2.
+
+C’est le principe du désordre maximum. Entre deux états possibles de même énergie, c’est la répartition qui donne le
+maximum de désordre qui l’emporte. Aussi les électrons occupent des orbitales différentes dans une sous-couche
+avant de compléter l’une d’entre elles et les autres d’entre elles.
+
+Exemples :
+
+si n = 1 : un seul choix,
+si n = 2 : c’est à partir de n = 2 et l = 1 : remplissage dans l’ordre de m1 = +1, m1 = 0, m1 = -1 puis m1 =
+
++1, m1 = 0, m1 = -1, cela signifie que s’il y a quatre électrons à caser, le premier va dans m1 = +1, le
+second dans m1 = 0, le troisième dans m1 = -1 puis le quatrième dans m1 = +1,
+
+si n = 3 : pas de changement par rapport à n = 2 jusqu’à n = 3 et l = 1, c’est à n = 3 et l = 2 : remplissage
+
+dans l’ordre de m1 = +2, m1 = +1, m1 = 0, m1 = -1 et m1 = -2puis m1 = +2, m1 = +1, m1 = 0, m1 = -1 et
+m1 = -2,
+3.6.3 Règles de Hund
+
+Les électrons occupent les orbitales atomiques les plus stables et se disposent dans l’ordre des énergies croissantes :
+1s < 2s < 2p < 3s < 3p < 4s… En 1925, Hund a établi quatre règles permettant d’aller encore plus loin sur la
+répartition des électrons. En réalité seuls les numéros 2 et 3 sont souvent cités mais comme étant les numéros 1 et 2 !
+
+La règle numéro 1 selon Hund est logique : &ldquor;Volle Schalen und Unterschalen haben den Gesamtdrehimpuls
+Null.” Autrement dit, les couches et les sous-couches électroniques complètes n’interviennent pas dans la suite de la
+répartition électronique. Elles ont les sommes (symbole : Σ) des nombres quantiques magnétiques et magnétiques de
+spin ml et ms, notées respectivement L et S, nulles :
+
+\begin{equation} \mathrm{L}=\sum_{\mathrm{i}}\left(\mathrm{~m}_1\right)_{\mathrm{i}} \text { et }
+S=\sum_{\mathrm{i}}\left(\mathrm{~m}_{\mathrm{s}}\right)_{\mathrm{i}} \end{equation}
+
+La règle numéro 2 selon Hund affirme : &ldquor;Der Gesamtspin S nimmt den maximal môglichen Wert an, die
+Spins der einzelnen Elektronen Si stehen also môglichst parallel” L’atome adopte dans son état fondamental une
+configuration présentant le plus grand nombre d’électrons non appariés mais avec spins identiques, surtout s’il s’agit
+d’une sous-couche à plusieurs orbitales atomiques. Ce qui est nouveau c’est que cela va dans le sens d’un maximum
+de la somme S des nombres de spin respectifs de chaque électron. C’est-à-dire avec des nombres quantiques de
+spin de +1/2. Cela s’explique par la corrélation de spin selon laquelle les électrons à spins non appariés et parallèles
+(c’est-à-dire identiques) ont tendance à rester éloignés et à se repousser moins fortement. Elle entraîne une
+contraction du volume de l’atome, ceci dans l’état fondamental, où la configuration de plus faible énergie s’impose.
+Une autre explication est l’effet d’écran ou blindage, déjà évoqué, joué par les orbitales atomiques des couches
+électroniques internes complètes. Il apparaît que les orbitales atomiques ne contenant qu’un seul électron y sont
+moins sensibles et donc plus proches du noyau, ce qui accroît la stabilité de l’atome.
+
+Exemple :
+
+L’atome de carbone dans son état fondamental : 6 électrons : 2 dans la couche électronique n = 1 et l = 0
+complète et 4 dans les sous-couches n = 2 et l = 0 complète et n = 2 et l = 1 incomplète. Pour cette dernière
+un électron dans l’orbitale atomique m1 = +1 avec ms = +1/2 et l’autre dans m1 = 0 et ms = +1/2. Par
+conséquent L = 1 et S = 1 d’oùl’état fondamental de l’atome de carbone 3P0 (l’exposant 3 provient de
+l’équation 2S + 1 et l’indice 0 de la différence J = L-S) selon la notation de Russell-Saunders (de 1923).
+
+Cette notation tient compte du fait qu’il y a forcément interaction entre le spin s de l’électron et le nombre quantique
+azimutal secondaire l, c’est-à-dire, pour faire plus simple, interaction entre la rotation de l’électron sur lui-même et
+celle autour du noyau. Selon cette notation, l’expression 3P0 pour l’atome de carbone représente le terme spec-
+troscopique de l’état le plus stable donc fondamental permettant d’en déduire la répartition électronique associée.
+
+L’écriture générale de tout terme spectroscopique est de type 2s+1Lj(J = |L-S| ou S ou L+S, respectivement si
+sous-couche moins qu’à moitié remplie, à moitié remplie ou plus qu’à moitié remplie). Cette interaction dite spin-
+orbite explique en fait qu’il y ait plusieurs états possibles dont le nombre N est donné par la formule :
+
+N = n !/(e ! χ (n — e) !)
+
+où n ! est la factorielle du nombre total d’électrons possibles dans la sous-couche électronique et e ! la factorielle du
+nombre d’électrons à répartir.
+
+Mais l’état fondamental en est déduit après utilisation des règles de Hund.
+
+Exemple :
+
+Revenons à l’atome de carbone, son état fondamental est donc Po (9 réponses possibles). Mais comme il y a
+deux électrons à répartir, cela fait 15 états possibles pour le nombre quantique secondaire l = 1, sachant que
+le maximum ici est de 6 électrons. Les autres sont 1D2(5 réponses possibles) et 1So (1 réponse possible).
+
+La règle numéro 3 selon Hund va plus loin au sens propre comme au sens figuré : &ldquor;Erlaubt das Pauli-Prinzip
+mehrere Konstellationen mit maximalem Gesamtspin S, dann werden die Unterzustande mit der Magnetquantenzahl
+ml so besetzt, dass der Gesamt-Bahndrehimpuls L maximal wird” D’une part elle concerne les atomes plus lourds et
+d’autre part tend à minimiser l’énergie de répulsion entre électrons et donc à stabiliser l’atome. Lorsque deux
+répartitions ont la même somme des nombres de spins, ce qui donne potentiellement plusieurs états fondamentaux,
+alors la répartition la plus stable (et par conséquent l’état fondamental) est celle qui a la plus grande somme L des
+nombres quantiques magnétiques tertiaires.
+
+En chimie organique peu d’atomes sont concernés par cette règle, dans la mesure où les états possibles selon la
+notation Russell-Saunders sont peu nombreux.
+
+Exemple :
+
+L’atome de vanadium a 23 électrons dont 3 dans la couche électronique incomplète n = 3 et l = 2. Il ressort,
+après calculs parmi 120 états possibles, qu’apparaissent les plus stables les états 4P et 4F. Pour ce dernier
+état cela correspond à un électron dans l’orbitale atomique m1 = +2 avec ms = +1/2, un dans m1 = +1 et
+ms = +1/2 et le troisième dans mt = 1 et ms = +1/2. Par conséquent L = 3 et S = 3/2. Par application de la
+règle numéro 3 de Hund, l’état fondamental de l’atome de vanadium est 4F, ayant le moment quantique
+secondaire total L le plus grand (L = 3 par rapport à 4P : L = 1).
+
+3.6.4 Principe de Pauli
+
+Deux électrons d’un même atome possèdent quatre nombres quantiques différents. Si les trois premiers sont
+
+identiques, la différence se fait sur le nombre quantique de spin (1925).
+
+Chaque orbitale peut admettre deux électrons au maximum1 avec deux nombres quantiques magnétiques de spin
+opposés ou appariés.
+
+Le fait qu’il y ait au maximum deux électrons par orbitale justifie le nombre quantique ms qui a pour valeurs +1/2 et -
+1/2. Mais selon la règle de Hund numéro 2 c’est l’électron de moment quantique de spin le plus élevé qui est présent
+d’abord dans l’état fondamental de l’atome donc le plus stable.
+
+Exemple :
+
+Pour n = 2 : déjà quatre électrons sont casés dans n = 1 et l = 0 puis n = 2 et l = 0. Ensuite le cinquième
+électron va dans n = 2, l = 1, m1 = +1 pour ms = +1/2 ; puis le sixième électron va dans n = 2, l = 1, m1 =
+0pour ms = +1/2 ; le septième électron va dans n = 2, l = 1, m1 = -1 pour ms = +1/2. Quant au huitième
+électron il va dans n = 2, l = 1, m1 = +1 pour ms = -1/2 et ainsi de suite… Toujours ilfaut commencer par le
+nombre quantique tertiaire ml le plus haut pour être en accord avec la règle numéro 2 de Hund.
+
+3.7 La géométrie
+
+Elle est liée au nombre quantique de moment angulaire orbital secondaire ou azimutal l. C’est la surface frontière,
+c’est-à-dire correspondant à une probabilité de présence de l’électron élevée.
+
+3.7.1 Si l = 0
+
+Ou orbitale s (ou sharp), elle est de forme sphérique ne dépendant que de r et non de θ et φ, selon les coordonnées
+sphériques. Cette orbitale tridimensionnelle concerne les électrons des niveaux 1s, 2s.
+
+Notons que le chiffre 1 se réfère au nombre quantique principal n. Si n vaut 1, alors l vaut 0 et à la couche K selon le
+modèle de Bohr. Si n vaut 2, alors l peut valoir 0 ; ce qui donne en partie la couche L… Cette orbitale est donc lié
+au nombre quantique principal n et au nombre quantique azimutal l dans le cas où il vaut 0 (par convention, les axes
+sont nommés comme ci-dessous : figure 3.12).
+
+Figure 3.12
+
+Exemple :
+
+Pour l’atome d’hydrogène, l’orbitale 1s (n = 1, l = 0 et m1 = 0) a un rayon de plus forte probabilité de 53
+pm pour un rayon moyen de 80 pm. Cette valeur de 53 pm est nommée le rayon de Bohr noté a0.
+
+Pour l’atome d’hydrogène, l’orbitale 2s (n = 2, l = 0 et m1 = 0) a pour valeurs respectivement 275pm ~ (3 +
+&lcy;/5) ag et 317 pm. Cependant celle-ci présente un autre maximum à 40pm ~ (3 - &lcy;/5) a0. Les valeurs
+de rmax se retrouvent sur la courbe ci-dessous exprimant le rapport r/ag en fonction de la probabilité de
+présence (figure 3.13).
+
+Figure 3.13
+
+Pour l’atome de carbone hydrogénoïde (de type C5+), l’orbitale 1s a un rayon de plus forte probabilité de 9
+pm et l’orbitale 2s de 46 pm. Quant au rayon moyen il est respectivement de 13 et 53pm. Notons que
+l’orbitale 2s a un nœud radial, c ‘est-à-dire que la fonction d’onde radiale, dépendante de la coordonnée
+sphérique r, s’annule une fois.
+
+Le nombre de nœuds radiaux d’une orbitale caractérisée par l, n est donné par la relation n-l-1, ce qui donne aucun
+nœud radial pour l’orbitale 1s et un seul pour l’orbitale 2s.
+
+Ces valeurs sont trouvées à partir des formules suivantes donnant des résultats approximatifs :
+
+le rayon de plus forte probabilité respectivement pour n = 1 et pour n = 2 :
+
+\begin{equation} r_{\max }=a_0 / Z \text { et } r_{\max }=(3+\sqrt{5}) \times a_0 / Z \end{equation} où a0 est le
+rayon de Bohr valant 53 pm (1pm = 10-12 m),
+
+le rayon moyen :
+
+\begin{equation} r_{\mathrm{moy}}=\left[\mathrm{a}_0 /(2 \times \mathrm{Z})\right] \times\left[3 \mathrm{n}^2-
+1(1+1)\right]. \end{equation} 3.7.2 Si l = 1
+
+ou orbitale p (ou principal), elles sont de formes doublement lobées et de symétrie axiale, il y a trois orbitales
+symétriques (symétrie de révolution, mais plan d’antisymétrie, c’est-à-dire changement de signe en passant par le
+noyau, comme xOz : amplitude — puis + avec plan nodal pour py) dépendant de θ donc directionnelles. Elles ont
+même énergie ou dégénérées.
+
+Le plan nodal est le plan où la fonction d’onde angulaire, dépendante des coordonnées sphériques θ et φ traverse le
+zéro.
+
+Il y en a une selon chaque axe : px, py et pz (figure 3-14). Elles concernent les niveaux 2p (n = 2, l = 1 et ml = -1, 0
+et 1), 3p (n = 3, l = 1 et ml = -1, 0 et 1)…
+
+Exemple :
+
+Pour l’atome d’hydrogène, l’orbitale 2p (n = 2, l = 1 et m1 = -1, 0 et +1) a un rayon de plus forte probabilité
+proche de 200pm pour un rayon moyen de 265pm1 ce qui montre la proximité des orbitales 2s et 2p.
+
+Pour l’atome de carbone hydrogénoïde, le rayon moyen vaut 44 pm pour une orbitale 2p et donc très proche
+de l’orbitale 2s. Une orbitale 2p n’a pas de nœud radial.
+
+Figure 3.143.7.3 Si l = 2
+
+Ou orbitale d (pour diffuse), elles sont de formes lobées (doublement ou quadruplement) et de symétrie axiale ou
+plane, il y a cinq orbitales (figure 3.15) correspondant aux cinq valeurs de \mathrm{m}_1:-2,-1,0,+1 et +2.
+
+Il y en a une selon l’axe \mathrm{Oz}: \mathrm{d}_{\mathrm{z}}{ }^2, doublement lobé (amplitude -) et annulaire
+( + : coloré) par rapport à l’origine.
+
+Ily en a trois selon les plans \mathrm{xOy}, \mathrm{yOz} et \mathrm{xOz}: \mathrm{d}_{\mathrm{xy}},
+\mathrm{d}_{\mathrm{yz}} et \mathrm{d}_{\mathrm{xz}} : quadruplement lobés selon les bissectrices des axes.
+
+Et il y en a une selon les axes \mathrm{Ox}, \mathrm{Oy}: \mathrm{d}_{\mathrm{x}-\mathrm{y}}^2{ }^2,
+quadruplement lobés selon ces axes (- suivant l’axe y’Oy et + suivant l’axe x’ Ox ).
+
+Exemple :
+
+Pour l’atome de carbone hydrogénoïde, le rayon moyen d’une orbitale 3d est de 93 pm.
+
+Figure 3.153.8 Bilan
+
+Il faut partir du principe que chaque électron occupe sa propre orbitale. Ce point de départ exige quelques
+approximations :
+
+il ne faut pas tenir compte des interactions répulsives entre électrons ; c’est l’approximation orbitalaire. Comme
+cette dernière est trop approximative, la notion d’effet d’écran ou blindage permet d’évaluer l’influence des autres
+électrons avec la méthode de Slater (1930), quantitativement par le calcul de la charge effective Z* ;
+
+il ne faut pas tenir compte du mouvement des noyaux atomiques, vu que ceux-ci sont beaucoup plus lourds que
+
+tous les électrons réunis ; c’est l’approximation de Born-Oppenheimer (1927).
+
+Exemple :
+
+Pour l’atome d’hydrogène, un électron (n = 1, l = 0, m1 = 0 et ms = +1/2) est localisé dans une orbitale
+sphérique de type 1s.
+
+Pour l’atome de carbone, cela est plus complexe. En effet les six électrons peuvent avoir la répartition
+correspondant à l’état fondamental 1 s^2 2 s^2 2 p^2 ou mieux 1 s^2 2 s^2 2 p_x{ }^1 2 p_y{ }^1. Deux de
+ces quatre électrons ( n=2, l=0, m_l=0, m_s=+1/2 et n=2, l=0, m_l=0, m_s=-1/2 ) vont être localisés dans
+l’orbitale de types (donc complète) et les deux autres (n =2, l=1, m_l=+1, m_s=+1/2 et n=2, l=1, m_l=0,
+m_s=+1/2 ) dans deux de type p. Par conséquent seuls deux électrons, les deux derniers, sont disponibles
+pour la formation de liaisons covalentes; nous reviendrons sur cette dernière notion, mais cela est important
+à signaler à ce point de la recherche de la répartition la plus favorable. Cependant expérimentalement
+l’atome de carbone s’entoure majoritairement de quatre liaisons nommées covalentes! Or selon l’écriture de
+l’état fondamental, seuls deux électrons sont accessibles. Cette incohérence se résout avec une autre
+écriture, celle de l’état de valence qui apporte une solution à ce problème. Cette répartition électronique 1
+s^2 2 s^1 2 p^3 justifie la disponibilité de quatre électrons dans le niveau n=2 notés: n=2, l=0, m_l=0,
+m_s=+1/2, avec n=2, l=1, m_l=+1, m_s=+1/2, avec n=2, l=1, m_l=0, m_s=+1/2, avec n=2, l=1, m_l= -1,
+m_s=+1/2. Cela revient à dire qu’il y a une promotion d’un électron de l’orbitale 2 s (n \left.=2, l=0, m_l=0,
+m_s=-1/2\right) vers une orbitale 2 p\left(n=2, l=1, m_l=-1, m_s=+1/2\right), cet apport d’énergie est
+compensé par l’augmentation du nombre de liaisons et par une diminution des répulsions entre électrons. La
+règle numéro 2 de Hund permet d’expliquer cette dernière répartition basée sur le fait que les électrons de
+même spin occupent le maximum d’orbitales atomiques de même énergie, ce qui donne 2 s ( 1 électron de
+spin +1/2 ) et 2 p ( 3 électrons de spins +1/2,+1/2 et +1/2 ) et un maximum de la somme S des nombres de
+spin respectifs de chaque électron.
+
+Pour l’atome d’azote, sept électrons sont présents dont la répartition peut être dans l’état fondamental 1 s^2
+2 s^2 2 p^3 avec cinq électrons dans la couche périphérique. Ces électrons peuvent être localisés dans
+l’orbitale 2 s\left(n=2, l=0, m_l=0\right. et m_s=+1/2 avec n=2, l =0, m_l=0 et \left.m_s=-1/2\right) et dans
+les orbitales de type 2 p\left(n=2, l=1, m_l=+1\right. et m_s= +1/2 avec n=2, l=1, m_l=0 et m_s=+1/2 et
+avec n=2, l=1, m_l=-1 et m_s=+1/2 ). Le principe de Pauli et la règle de Hund permettent d’expliquer cette
+répartition basée sur le fait que les électrons de spins opposés occupent complètement l’orbite 2s et
+partiellement les orbitales 2 p avec un électron dans chacune. Ce qui donne 2 s avec 2 électrons de spins
++1/2 et -1/2 et 2 p avec 3 électrons de spins +1/2,+1/2 et +1/2.
+
+Pour l’atome d’oxygène, les huit électrons donnent la répartition dans l’état fondamental 1 s^2 2 s^2 2 p^4
+avec six électrons dans la couche périphérique. Ils sont alors localisés dans l’orbitale complète 2 s\left(n=2,
+l=0, m_l=0\right. et m_s=+1/2 avec n=2, l=0, m_l=0 et \left.m_s=-1/2\right) et dans les trois orbitales 2
+p\left(n=2, l=1, m_l=+1/2\right. et m_s=+1/2 avec n=2, l=1, m_l=+1 et m_s=-1/2 avec n=2, l=1, m_l=0 et
+m_s=+1/2 et avec n=2, l=1, m_l =-1 et m_s=+1/2 ). Il s’avère que l’orbitale 2 p_x est complète..
+
+3.9 Les paramètres atomiques
+
+À partir des notions précédentes relativement abstraites et éloignées des mesures qui peuvent être effectuées dans un
+laboratoire, il est nécessaire de faire le lien avec du quantitatif, des grandeurs qui permettent d’analyser ou même
+d’anticiper le devenir d’une expérience à faire ou en cours. Cependant elles sont la conséquence macroscopique des
+notions abordées qui sont, elles, de l’ordre du microscopique et même de l’ultramicroscopique.
+
+3.9.1 Le rayon atomique
+
+L’atome peut être assimilé à une sphère, le rayon atomique en est le rayon en toute logique. Il représente
+l’occupation de l’atome seul, ce qui n’est rarement le cas. C’est pour cela qu’il existe plusieurs notions de rayons
+
+atomiques. Il y a le rayon covalent, calculé en divisant par deux la distance interatomique d’atomes voisins
+identiques, il exprime le rapprochement maximum d’atomes liés.
+
+Il y a le rayon de Van der Waals (dès 1873) calculé lorsque les deux atomes sont simplement collés l’un à l’autre,
+sans qu’il y ait vraiment une liaison chimique ; il s’agit donc de rapprochement entre atomes non liés.
+
+Il apparaît que ce rayon est supérieur au rayon atomique ou covalent, ceci s’explique par une interpénétration des
+atomes lors de la formation de la liaison chimique.
+
+Rappelons, à titre de comparaison, que le rayon du noyau de l’atome est donné par la relation approximative (une
+des formules de Von Weizsácker, de 1935) :
+
+\begin{equation} \mathrm{r}=\mathrm{r}_0 \times(\mathrm{A})^{1 / 3} \end{equation}
+
+où ro varie de 1.2 à 1.4 χ 10-3 pm et A le nombre de masse de l’élément. Ainsi les rayons des noyaux des atomes
+d’hydrogène (A = 1), de carbone (A = 12), d’azote (A = 14) et d’oxygène (A = 16), pour les principaux cités ici,
+sont respectivement 1.40 χ 10-3, 3.20 χ 10-3, 3.37 χ 10-3 et 3.53 χ 10-3 pm (pour ro = 1.4 χ 10-3 pm).
+
+Exemple :
+
+Voici respectivement le rayon covalent et le rayon de Van der Waals de quelques atomes (+ tableau 3.16 et
+figure 3.17) :
+
+Pour l’atome d’hydrogène : 37 pm et 130 pm. Rappelons que les calculs sur l’orbitale 1s occupée donnent
+des valeurs de 53 pm et 80 pm1 ce qui signifie que ces valeurs révèlent l’aptitude de l’atome d’hydrogène à
+s’unir à d’autres atomes.
+
+Pour l’atome de carbone : 77 pm et 165 pm. Les calculs de tailles des orbitales ont données 9 pm et 13 pm
+pour l’orbitale 1s, 46pm et 53 pm pour l’orbitale 2s et 44 pm pour l’orbitale 2p. Les résultats montrent que
+l’atome de carbone à plus tendance à se lier à d’autres atomes que d’être seul (pour information la liaison
+carbone-carbone dans le diamant, constitué uniquement de carbone est de 150pm).
+
+Tableau 3.16Autres atomes, valeurs (en pm)N Z = 7O Z = 8F Z = 9S Z = 16Cl Z = 17Br Z =
+3574/15566/15064/135104/18099/180114/190rayon covalent/rayon de Van der Waals
+Figure 3.17Comparativement à l’atome de carbone (Z = 6 avec 77 pm et 165 pm), il y a un phénomène de
+contraction de l’atome malgré l’apport d’électrons supplémentaires.
+
+Cela s’explique par l’effet d’écran (figure 3.18) résultant de la répulsion des électrons internes sur un électron
+externe, ce qui revient à dire que l’attraction avec le noyau est amoindrie. C’est le blindage ou effet d’écran déjà
+évoqué, ici entre deux électrons de la couche 1s et un électron de la couche 2s. Ce dernier se retrouve moins attiré
+par le noyau noté N.
+
+Figure 3.18
+
+Il y a un écart entre la charge totale du noyau Ze et la charge effective Z*, appelé constante d’écran notée σ. Plus cet
+écart en pourcentage est important, plus un électron externe est repoussé.
+
+Elle se calcule selon la méthode de Slater (de 1930) à l’aide du tableau 3.19.
+
+Tableau 3.19Contribution des autres électronsÉlectron d’originen-2, n-3…n-1nn+1, n+2…s pdfs
+p10.850.35000d1110.3500f11110.350
+
+Exemple de calcul :
+
+Prenons le cas d’un électron d’une des deux orbitales 2p de l’atome de carbone. Cela donne des interactions
+avec les 2 autres électrons des orbitales 2p (soit 2 x 0.35 = 0.70), avec l’électron de l’orbitale 2s (soit 0.35)
+et avec les électrons de l’orbitale 1s (soit 2 x 0.85 = 1.70), ce qui donne une constante d’écran σ de 2.75. La
+charge effective est alors de 3.25.
+
+Les mesures effectuées des constantes d’écran en 1960 par Clementi et Raimondi ont donné des résultats très
+proches (tableau 3.20 : valeur de Slater/valeur de Clementi-Raimondi).
+
+Tableau 3.20CNOF2.75/2.853.10/3.073.45/3.553.80/3.90
+
+En analysant la perte de charge des quatre atomes précédents, les résultats montrent que c’est l’atome de carbone
+qui subit la plus forte (tableau 3.21). En conclusion, en allant de l’atome de carbone (Z = 6, σ = 2.75, Z* = 3.25 et
+%AZ = -46%) à l’atome de fluor (Z = 9, σ = 3.80, Z* = 5.20 et %AZ = -42%), l’attraction des électrons situés sur
+les couches électroniques les plus éloignés du noyau par ce dernier augmente et diminue le rayon covalent comme le
+rayon de Van der Waals.
+
+Tableau 3.21CNOF6.00/2.75/3.25 -46%7.00/3.10/3.90 -44%8.00/3.45/4.55 -43%9.00/3.80/5.20 -42%
+3.9.2 L’énergie d’ionisation
+
+C’est l’énergie à fournir (donc positive : endoénergétique et/ou endothermique s’il s’agit de chaleur) pour extraire un
+électron d’un atome mais à l’état gazeux :
+
+\mathrm{X}_{\mathrm{gaz}} \longrightarrow \mathrm{X}^{+}{ }_{\mathrm{gaz}}+ électron
+
+À titre indicatif, voici les valeurs approximatives d’énergie de première ionisation (expulsion du premier électron :
+figure 3-22) pour quelques atomes, exprimés en kilo-joules par mole : H : 1310, C : 1090, N : 1400, O : 1310, S :
+1000, Cl : 1250, Br : 1140… Quant aux valeurs de seconde ionisation, toujours en kilojoules par mole : C : 2350,
+N : 1860, O : 1990… Il ressort de ces valeurs dans un premier temps que l’atome de carbone peut céder plus
+aisément un électron que les autres atomes (excepté le soufre) et dans un second temps que l’expulsion d’un second
+électron de l’atome de carbone s’avère plus difficile.
+
+Figure 3.22
+
+Revenons sur l’énergie de première ionisation de l’atome de carbone, elle est plus basse que celle des autres atomes
+cités. Cela s’explique par l’effet d’écran résultant de la répulsion des électrons internes sur un électron externe, ce
+qui revient à dire que l’attraction avec le noyau est amoindrie.
+
+D’après les valeurs de la méthode de Slater, pour l’atome de carbone, dans l’état de valence, l’effet d’écran vaut
+0.35 pour un électron 1s (charge effective de 5.65), 2.75 pour un électron 2s (charge effective de 3.25) comme
+pour un électron 2p. Ce classement évoque l’ordre de remplissage des orbitales atomiques puisque l’orbitale 1s va
+se remplir tout d’abord étant moins repoussée et plus proche du noyau atomique. Puis se remplissent l’orbitale 2s et
+les trois orbitales 2p qui apparaissent, à ce niveau, identiques, ayant le même effet d’écran. Sous un autre aspect cela
+prouve qu’un électron 1s est plus lié au noyau atomique qu’un électron 2s ou 2p.
+
+Ceci n’est qu’illusion puisque, selon la règle de Klechkowski, l’orbitale 2s se remplit avant la couche 2p ; cette
+dernière a donc une énergie supérieure à la première. L’explication provient du fait qu’en comparant un électron 2s
+et un électron 2p, le premier peut mieux pénétrer la couche 1s que le second, limité par la présence d’un plan nodal
+dans l’orbitale 2p et confirmé par leur géométrie sphérique pour 2s et doublement lobée pour 2p.
+
+Les orbitales 2s et 2p ne sont pas entre elles dégénérées. Si cela n’était pas le cas, la dégénérescence les rend
+identique et indifférenciable avec des écarts entre énergies d’ionisation proches (tableau 3.23).
+
+Tableau 3.23Énergie d’ionisation de M à \mathrm{M}^{+}Énergie d’ionisation de \mathrm{M}^{+} à
+\mathrm{M}^{2+}Énergie d’ionisation de \mathrm{M}^{2+} à \mathrm{M}^{3+}Énergie d’ionisation de
+
+\mathrm{M}^{3+} à \mathrm{M}^{4+}1090235046206220Valeurs en kJ.mol-1
+
+Les valeurs trouvées : 1260, 2270 et 1600 confirment, malgré ce raisonnement simpliste, ce qui précède, à savoir la
+non-dégénérescence entre les sous-couches 2s et 2p chez l’atome de carbone.
+
+Comparativement l’atome d’azote (Z = 7) a pour constante d’écran 0.35, 3.10 et 3.10 (charge réduite
+respectivement 6.65, 3.90 et 3.90) pour respectivement un électron 1s, 2s et 2p. L’effet d’écran représente pour les
+électrons 2s et 2p pour l’atome de carbone 46 % de la charge totale et pour l’atome d’azote 44 %, cet effet étant
+plus important pour l’atome de carbone explique une énergie d’ionisation plus faible pour le premier (1090 kJ.mol-1)
+que pour le second (1400 kJ.mol-1). À titre indicatif l’atome d’oxygène a un effet d’écran correspondant à 43 % de
+la la charge totale (1310 kJ.mol-1).
+
+Cette tendance de la diminution de l’effet d’écran décroissant explique aussi la diminution du « rayon atomique » :
+77, 74 et 66 en pm pour respectivement l’atome de carbone, d’azote et d’oxygène.
+
+En conclusion, l’atome de carbone a des disponibilités plus favorables que ces atomes voisins pour perdre un
+électron. il peut donc avoir tendance à devenir un cation. Sans aller jusque là il peut devenir un « cation partielle » ou
+carbocation. Il y a alors présence d’une charge électrique positive partielle notée δ+ face à des atomes voisins
+comme l’atome d’oxygène ou l’atome d’azote, plus difficilement ionisables.
+
+3.9.3 L’affinité électronique
+
+C ‘est la différence d’énergie entre celle d’un élément et celle de son anion, à l’état gazeux ou cela revient à parler
+d’énergie libérée (donc négative) ou parfois fournie lors de la fixation d’un électron. Cette différence d’énergie est
+l’opposé de l’affinité électronique, une valeur positive correspond à une fixation exothermique :
+
+\mathrm{X}_{\mathrm{gaz}}+ électron   → \mathrm{X}_{\mathrm{gaz}}^{-}
+
+À titre indicatif, voici les valeurs approximatives pour quelques atomes, exprimés en kilojoules par mole : H : 70, C :
+122, N : -7, O : 141, S : 200, Cl : 350, Br : 325…
+
+Plus une affinité électronique est positive et élevée, plus la formation de l’anion associé est favorisée. Plus l’électron
+arrivant est soumis à une forte charge nucléaire effective Z*, plus l’affinité électronique de l’atome concerné est
+importante, cela signifie aussi que l’orbitale la plus basse vacante BV (des deux orbitales frontières) est d’énergie
+favorable et stable.
+
+Il ressort de ces valeurs que l’atome de carbone a plus de difficulté à capter un électron que l’atome d’oxygène.
+
+En conclusion, l’atome de carbone peut aussi avoir tendance à devenir un anion ou partiellement un anion ou
+carbanion par la présence d’une charge électrique partielle négative δ-.
+
+3.9.4 L’électronégativité
+
+De l’étude de l’énergie d’ionisation et de l’affinité électronique, l’atome de carbone apparaît comme ambivalent.
+Rappelons que cette approche est grossière et à l’état gazeux, mais révélatrice d’une tendance. Mais il s’agit d’une
+approximation au niveau de l’atome.
+
+L’électronégativité révèle la tendance d’un atome dans une molécule à attirer les électrons. Elle est symbolisée par la
+lettre Χ.
+
+Si un élément est électronégatif (forte attraction des électrons), c’est qu’il a une énergie d’ionisation élevée et une
+affinité électronique élevée, comme l’atome de fluor (respectivement 1680 et 320 kilojoules par mole). Les deux
+orbitales frontières ont alors une énergie faible, la charge nucléaire effective Z* est élevée et le rayon covalent petit.
+
+À l’opposé un élément est électropositif (tendance à perdre des électrons) si son énergie d’ionisation est faible et son
+affinité électronique de même, comme l’atome d’hydrogène (respectivement 1310 et 70 kilojoules par mole).
+
+Quantitativement l’électronégativité s’évalue selon diverses méthodes.
+
+En 1932, selon l’échelle de Pauling, elle se définit à partir de la notion d’énergie de formation des liaisons et de deux
+valeurs références fixées à 2.20 pour l’atome d’hydrogène et à 3.98 pour l’atome de fluor :
+
+\begin{equation} \mathrm{AA}_{\mathrm{gaz}} \longrightarrow 2 \mathrm{~A}_{\mathrm{gaz}} \end{equation}
+
+En 1934, selon l’échelle de Mulliken, elle est définie comme étant une moyenne entre l’énergie d’ionisation et
+l’affinité électronique. Les valeurs références sont respectivement de 2.10 et 4.42.
+
+Ces deux échelles sont cohérentes et consistent en une échelle de valeurs allant de 0.8 à 4.5.
+
+L’atome de carbone a une électronégativité (Pauling/Mulliken) Χ approximativement de 2.55/2.67 (moyenne =
+2.61), ce qui le situe entre l’atome de fluor (3.98/4.42, moyenne = 4.20), l’atome d’oxygène (3.44/3.21, moyenne =
+3.33), l’atome d’azote (3.04/3.08, moyenne = 3.06) d’un coté et l’atome d’hydrogène (2.20/2.10, moyenne =
+2.15) de l’autre.
+
+Il est à noter que vu la valeur de l’électronégativité de l’atome de carbone, ce dernier se situe plus du côté des
+atomes ayant tendance à devenir des cations, mais cela ne peut être qu’une tendance, puisqu’il n’y a pas
+proportionnalité.
+
+Il est aussi question de polarisabilité α d’un atome, à savoir son aptitude à être déformé par un champ électrique
+comme celui d’un ion. C’est le cas si les orbitales frontières sont proches l’une de l’autre. Mais l’atome de carbone
+est peu concerné par cette influence puisque sur une échelle de 0 à 20, elle est chiffrée à 0.001 comparativement au
+3.88 de l’atome d’oxygène et 3.66 de l’atome de chlore.
+
+3.10 Fil rouge (ii)
+
+Rappel de l’épisode précédent :
+
+En 1912, le prix Nobel de Chimie fut attribué à Victor Grignard pour la raison suivante : for the discovery of the
+so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry.
+
+Presque tout a été dit sur l’atome de carbone.
+
+Mais il est bon d’en savoir un peu plus sur l’intérieur de l’atome de magnésium. Douze électrons sont présents dont
+la répartition peut être dans l’état fondamental 1s2 2s2 2p6 3s2 avec deux électrons dans la couche périphérique. Ces
+deux électrons vont être localisés dans l’orbitale 3s (n = 3, l = 0, ml = 0 et ms = +1/2 et n = 3, l = 0, ml = 0 et ms =
+-1/2) et non un dans l’orbitale 3s et l’autre dans l’orbitale 3px. Cela est contraire à la règle de Hund mais se prouve à
+partir des énergies d’ionisation. En effet l’énergie de première ionisation est de 737.7 kJ.mol-1 et l’énergie de
+seconde ionisation de 1450.7 kJ.mol-1, avec un écart de 713.0 kJ.mol-1. L’écart est sensiblement égal à l’énergie de
+première ionisation, ce qui tend à montrer que les deux électrons sont dans la même orbitale. Sinon les orbitales 3s et
+3p étant non dégénérées, l’écart aurait été plus grand. Notons que ces valeurs sont plus faibles que celles de l’atome
+de carbone. Sachant que l’affinité électronique de l’atome de magnésium est considérée comme nulle, cela montre la
+tendance de cet atome à former un ion positif comme l’ion magnésium Mg2+.
+
+Rayon covalent (141pm) et rayon de Van der Waals (173 pm) sont voisins et plus élevés que ceux de l’atome de
+carbone (77 et 165 pm), avec un effet d’écran de 9.15 soit un perte de 76 % (Z = 12 et Z* = 2,85 !). L’attraction
+entre le noyau de l’atome et les deux électrons de l’orbitale 3s étant effective à 24 % explique le fait que cet atome
+soit volumineux.
+
+Enfin détail intéressant (qui n’est pas un détail en fait !), l’électronégativité de l’atome de magnésium est de 1.31
+(échelle de Pauling), comparativement à celle de l’atome de carbone de 2.55.
+
+3.11 Épilogue 3
+
+En 1668, La Fontaine écrivait dans sa fable Le lion et le rat on a souvent besoin d’un plus petit que soi. Cette
+sentence s’applique assez bien ici à conclure cette deuxième partie. Qui est ici le nettement plus petit que soi ?
+
+Ce peut être l’électron (et ses condisciples). C’est le maillon essentiel dans la compréhension de l’atome, entité à
+géométrie variable, et de son comportement avec son entourage. L’état du ou des électron(s) permet d’anticiper le
+devenir de l’atome. Qui dit électron dit atome.
+
+Ce peut être l’atome de carbone, les électrons lui confèrent une triple dynamique, celle de son état (fondamental ou
+de valence), celle de son comportement vis-à-vis des autres atomes (carbocation ou carbanion ou autre.) et celle de
+sa géométrie globale potentiellement favorable. Tout cela réuni explique la place que prend l’atome de carbone dans
+notre vie. Il apparaît être le seul atome à pouvoir être la trame sur laquelle vont se greffer d’autres atomes qui lui sont
+proches et compatibles. Et ils sont peu nombreux. Moralité, sans hésiter, il est évident d’affirmer qu’on a souvent
+besoin d’un plus petit que soi…
+
+4. De l’atome à la moléculeJean-Louis Migot4.1 Prologue 4
+
+La quatrième partie aborde le comportement de ces atomes en colonie. Cela donne la molécule allant ici
+jusqu’à des structures plus évoluées possédant des chaînes dites carbonées. Les combinaisons sont précises et
+délicates à manipuler, les interdits existent. Elles sont aussi nombreuses et peuvent subir des extensions aussi
+bien linéaires que spatiales. Bien évidemment l’examen de ces chaînes carbonées n ‘excluepas l’inclusion ou
+le voisinage d’autres atomes dans ou sur celles-ci.
+
+Même si la notion deflou est récurrente dans les notions précédemment abordées, tout cela relève d’investigations
+rigoureuses où expérimentations physico-chimiques et mathématiques ont été des outils indispensables et où analyse
+et connaissance ont pris le relais. Il est vrai que, vu la complexité progressive de l’étude de l’atome, un certain
+empirisme sert de point de départ de compréhension mais c’est un empirisme logique. Ce que les philosophes
+appellent positivisme.
+
+En tout état de cause et simultanément les briques et la manière de les assembler ont été identifiées, les premières par
+la connaissance de l’atome et la seconde par l’exploration de la liaison chimique. Dans quel autre domaine y-a-t-il eu
+une telle connivence entre ces deux domaines en si peu de temps ?
+
+4.2 Première approche : la liaison covalente
+
+Comme nous l’avons déjà vu, le point de départ est le principe que dans l’atome le noyau plus lourd est immobile et
+que le ou les électron(s) gravite(nt) autour de lui. C’est l’approximation de Born-Oppenheimer. Autrement dit seuls
+les électrons, et encore pas tous, vont être concernés par ce qui va suivre.
+
+4.2.1 Définitions
+
+La transition évoquée dans le titre impose la création de liens, puisqu’il y a passage d’un atome vers une structure
+polyatomique : la molécule (l’atome en général a peu d’aptitudes à rester seul mais il existe des exceptions).
+
+Ce lien est la liaison chimique à l’intérieur même de la molécule donc intramo-léculaire. Il est le ciment qui unit deux
+atomes entre eux. Reste à savoir de quels ingrédients est-il constitué ?
+
+Il peut être soit covalent, soit ionique, soit partiellement covalent-ionique. Encore ce flou., car c’est selon les
+circonstances internes ou externes.
+
+Covalent est le qualificatif pour une présence matérielle entre les deux atomes. Elle est assurée par des partenaires
+
+longuement évoqués ci-dessus et qui justifient enfin leur existence : les électrons. Ces derniers se localisent dans la
+zone interatomique, avec l’aide des orbitales atomiques ou ce qu’ils en restent.
+
+Ionique est tout autre. C’est un lien d’influence de type électrique. Les électrons toujours là ne sont plus dans la zone
+interatomique, mais d’un coté uniquement. L’un des atomes se retrouve enrichi en électrons et devient chargé
+négativement, cela donne un anion. L’autre atome est appauvri en électrons et donne un cation.
+
+4.2.2 La réalité
+
+Partiellement covalent-ionique ?
+
+Dans la chimie des liaisons entre atomes de carbone exclusivement ou avec d’autres atomes, elle est majoritairement
+covalente, mais non à 100 %. Une double justification explique cet état de fait. Avant et pendant. Avant et pendant
+quoi ?
+
+La disparition d’une liaison chimique et la formation d’une nouvelle. Cette transformation n’est autre que le processus
+élémentaire de la réaction chimique.
+
+Avant ? La notion d’électronégativité affecte à cette liaison une proportion de liaison ionique. Les électrons alors se
+déportent vers l’atome le plus électronégatif. Cela justifie le fait qu’un atome (pourquoi pas de carbone) soit souvent
+associé à une charge électrique partielle positive notée δ+ et l’autre (pourquoi pas de carbone) à une charge
+électrique partielle négative notée δ-. Tout cela dépend de l’électronégativité des atomes concernés, le moins
+électronégatif est dans le premier cas et le plus électronégatif dans le second cas. Il est alors question de liaison
+covalente polaire
+
+Pendant ? Tout se disloque pour atteindre un nouvel état. Il faut savoir que certaine réaction chimique s’explique par
+la formation de composé intermédiaire à faible durée de vie ayant une liaison chimique ionique affectant un atome de
+carbone. Il sera alors question de carbocation ou de carbanion, selon les atomes avoisinants. Respectivement dans
+une liaison entre un atome de carbone et un atome d’oxygène, le premier a une charge électrique partielle positive et
+dans une liaison entre un atome de carbone et un atome d’hydrogène, le premier a une charge électrique partielle
+négative.
+
+Et après… Rien n’est ni blanc, ni noir ! Avec l’atome de carbone, rare est la liaison chimique purement covalente ni
+purement ionique ; mais tout de même avec une tendance pour la première sans rarement l’atteindre.
+
+4.2.3 Théorie du lien de valence ou théorie du doublet électronique
+
+En 1916 selon Lewis puis en 1927 selon Heitler et London, une liaison chimique se forme quand un électron d’une
+orbitale atomique provenant d’un atome A apparie son spin avec celui d’un électron d’une orbitale atomique
+provenant d’un atome B, afin de respecter le principe de Pauli (1925). Cela peut être aussi un atome fournissant un
+doublet d’électrons à un atome possédant une orbitale atomique vide.
+
+Ces électrons sont dits de valence et sont situés sur la couche externe, à l’opposé des autres électrons dits de cœur.
+
+Autrement dit, supposons qu’un électron noté eA de moment magnétique de spin ms = +1/2 soit mis en présence
+d’un autre électron eB de moment magnétique de spin mS = -1/2, il y a création d’une liaison chimique.
+
+La répartition des deux électrons peut se faire selon l’axe des atomes dans le cas d’orbitales atomiques sphériques
+de type s. Il est alors question de liaison σ (ou sigma) de symétrie cylindrique (figure 4.1).
+
+Figure 4.1
+
+Il peut se faire aussi latéralement, selon des axes perpendiculaires à l’axe des atomes, dans le cas de certaines
+orbitales atomiques doublement lobées p, il est alors question de liaison π (ou pi : figure 4.2).
+
+Figure 4.2
+
+Petit rappel :
+
+Lobe gris : Fonction d’onde positive et lobe blanc : Fonction d’onde négative
+
+Cependant cette théorie présente des lacunes. C’est-à-dire que les prévisions géométriques prévues par cette
+conception de la liaison chimique ne sont pas confirmées par la réalité. En effet les orbitales π faisant des angles de
+90° entre elles, les angles de liaison doivent avoir également cette valeur. Ainsi elle prévoit pour la molécule d’eau un
+angle H-O-H de 90° alors qu’il est de 104.5°.
+
+De même pour les dérivés du carbone elle n’explique pas le fait d’avoir parfois des angles de liaison de 109 °, de
+120 ° ou de 180 °. En tenant compte de l’atome de carbone dans son état fondamental 1s2 2s2 2p2 seules deux
+liaisons covalentes de type σ de type 2p sont prévisibles. Alors que dans son état de valence 1s2 2s1 2p3 il va y
+avoir dans une molécule création de quatre liaisons covalentes σ une de type 2s et trois de type 2p, qu’il est difficile
+d’imaginer dans l’espace avec des angles de 90°. Il s’avère donc que la représentation des quatre orbitales
+atomiques disponibles n’est pas satisfaisante et qu’une autre approche doit être envisagée pour s’adapter à cette
+théorie afin d’en garder l’esprit. C ‘est l’hybridation, théorie énoncée par Pauling en 1931.
+
+4.2.4 Orbitales moléculaires 4.2.4.1 Définition
+
+C’est une orbitale décrivant la manière dont les électrons se répartissent au sein de la molécule. Chaque orbitale
+moléculaire est occupable potentiellement par deux électrons de spins opposés ou appariés, toujours par rapport au
+principe de Pauli.
+
+Le point de départ est l’approximation orbitalaire moléculaire qui suggère que chaque électron de la molécule a sa
+fonction d’onde distinct des autres ; ces fonctions d’onde monoélectroniques, qui décrivent ensemble la fonction
+d’onde de tous les électrons de la molécule, sont les orbitales moléculaires et sont remplies en respectant les mêmes
+règles que celles des orbitales atomiques. La seule différence est qu’elles n’auront pas la même situation énergétique.
+Ainsi, après un examen superficiel du schéma ci-dessous, les deux orbitales atomiques situées sur la même
+horizontale donnent, en se combinant, deux orbitales moléculaires décalées énergétiquement verticalement, la plus
+stable étant l’orbitale inférieure (figure 4.3).
+
+Figure 4.34.2.4.2 Cas de la molécule de dihydrogène 4.2.4.2.1 Aspect géométrique
+
+Approximativement l’orbitale moléculaire va être construite à partir des orbitales atomiques par combinaison linéaire
+des orbitales atomiques ou CLOA (LCAO ou linear combinaison of atomic orbitals), méthode initiée par Lennard-
+Jones en 1929.
+
+L’électron étant proche d’un noyau, sa fonction d’onde moléculaire est assimilable à l’orbitale atomique
+correspondante. Par exemple, la fonction d’onde de l’électron proche d’un atome d’hydrogène dans une molécule
+de dihydrogène est proche de l’orbitale atomique 1s. Mais si les électrons s’éloignent de leurs noyaux respectifs ou
+alors la distance entre les deux atomes d’hydrogène diminue, il y a l’attraction ES d’un électron par l’autre noyau
+atomique et vice-versa. En revanche il y a la répulsion ER des électrons entre eux. L’énergie totale EL (avec EL = ER
++ ES) atteint un minimum pour r = r0, distance qui n’est autre que la longueur de la liaison chimique (figure 4.4). Les
+électrons se positionnent dans cette région où les orbitales atomiques se superposent positivement et vont subir une
+métamorphose.
+
+Figure 4.4
+
+Ainsi d’une manière globale (figure 4.5) deux orbitales atomiques de type s donnent par combinaison linéaire additive
+(+/+) une orbitale moléculaire notée σ (symétrie de révolution autour de l’axe internucléaire) de type s c’est-à-dire
+apparemment sphérique. Alors que les deux orbitales initiales sont sphériques, l’orbitale finale est en réalité ovoïde,
+de symétrie cylindrique (mais sphérique vue selon l’axe). Cette forme ovoïde provient de l’interpénétration de deux
+
+lobes centrés sur chaque atome constitutif de la liaison ainsi formée.
+
+De même, deux orbitales atomiques de type s donnent par combinaison linéaire soustractive (+/-) une orbitale
+moléculaire notée σ* (symétrie de révolution autour de l’axe internucléaire). Alors que les deux orbitales initiales sont
+sphériques, l’orbitale finale est doublement lobée, de symétrie cylindrique (mais sphérique vue selon l’axe). Ces deux
+lobes de signes opposés sont séparés par un plan nodal (interférence nulle).
+
+Figure 4.54.2.4.2.2 Aspect énergétique
+
+Deux orbitales atomiques principalement de la couche de valence donnent deux orbitales moléculaires dites de
+valence.
+
+1er cas : un recouvrement important des deux orbitales atomiques favorise une liaison covalente forte et donc une
+molécule stable. Ce critère de stabilité est justifié par le principe de Pauli imposant la présence de deux électrons
+dans des états différents donc de moments de spin appariés.
+
+Le principal critère énergétique de formation d’orbitales moléculaires est un même ordre de grandeur des énergies
+des orbitales atomiques initiales.
+
+L’une est dite liante notée σ, car d’énergie basse, plus basse que celles des orbitales atomiques. Elle correspond à
+
+la fonction d’onde Ψ = Oa + &Fcy;&softcy; (figure 4.6). Les électrons se trouvent dans la zone entre les deux
+noyaux et justifient la notion de liaison covalente. Il existe une distance d’énergie minimale notée r0 correspondant à
+la longueur de la liaison entre atomes d’hydrogène. La formation d’orbitales moléculaires liantes est un recouvrement
+additif (constructif) s + s positif des orbitales atomiques.
+Figure 4.6
+
+L’autre est dite antiliante notée σ* ou d’énergie haute, plus haute que celles des orbitales atomiques. Elle
+
+correspond à la fonction d’onde \Psi^*=\Phi_{\mathrm{a}}-\Phi_{\mathrm{b}} (figure 4.7). Les électrons y ont
+peu de probabilité de se trouver dans la zone entre les deux noyaux et plutôt dans des zones extérieures à la position
+des noyaux car c’est une situation de répulsion. La présence d’électrons dans cette orbitale moléculaire ne peut que
+déstabiliser la molécule. La proximité des atomes de plus en plus proches l’un de l’autre accroit l’énergie et
+déstabilise l’ensemble. La formation d’orbitales moléculaires antiliantes est un recouvrement soustractif s - s
+(destructif) négatif des orbitales atomiques.
+Figure 4.7
+
+Le schéma de l’atome de dihydrogène dit des niveaux d’énergie est donné par la figure 4.8.
+
+Figure 4.8
+
+Le caractère antiliant est plus antiliant que le caractère liant n’est liant. Ce qui peut se traduire par le fait que l’orbitale
+moléculaire σ* antiliante est plus déstabilisée que l’orbitale moléculaire σ liante n’est stabilisée.
+
+En faisant le bilan de cette combinaison, il y a création d’une liaison covalente simple, cela donne un total de deux
+électrons appariés ÎJ en accord avec la règle du duet.
+
+En faisant intervenir les orbitales de type s, la liaison covalente ainsi formée sera nommée σ ou sigma et est assez
+résistante puisque son énergie de liaison (ou plutôt enthalpie de liaison, car la mesure se fait à pression constante) est
+de 432 kJ.mol-1. À titre indicatif la liaison covalente a une énergie comprise entre 250 et 400 kJ.mol-1. Cette énergie
+de liaison est définie à partir à partir des atomes pris à l’état gazeux.
+
+2e cas : si le recouvrement est nul, il est question de situation non liante et alors les orbitales moléculaires résultantes
+ont des énergies proches de celles des orbitales atomiques d’origine.
+
+4.2.4.3 Cas théorique de la « molécule de dicarbone »
+
+Ainsi la liaison entre deux atomes de carbone va donner à partir de deux fois quatre orbitales atomiques, huit
+
+Ainsi la liaison entre deux atomes de carbone va donner à partir de deux fois quatre orbitales atomiques, huit
+orbitales moléculaires.
+
+De manière générale, le nombre d’orbitales moléculaires correspond à la somme des orbitales atomiques prises en
+compte, ici 4 + 4 = 8.
+
+Les orbitales atomiques 2s et 2py (par convention l’axe y’y est l’axe internucléaire), qui ne sont pas dégénérées,
+contribuent à la formation des orbitales moléculaires 3 \sigma_{\mathrm{g}} et 4 \sigma_{\mathrm{u}}{ }^* d’une
+part (figure 4.9 ) et 5 \sigma_{\mathrm{g}} et 6 \sigma_{\mathrm{u}}{ }^* d’autre part (figure 4.10).
+
+Figure 4.9Figure 4.10
+
+Les indices g et u sont associées à la parité des orbitales moléculaires ; g et u signifient paire ou impaire, selon
+respectivement g s’il y a symétrie centrale du signe de l’orbitale par rapport au centre de la molécule et u s’il n’y a
+pas symétrie centrale. Cette notation ne concerne que les molécules diatomiques homonucléaires et par large
+extension les liaisons entre atomes identiques pour les molécules polyatomiques.
+
+Les orbitales atomiques 2px et 2pz contribuent à la formation des orbitales moléculaires 1uu (doublement
+dégénérées) et 27rg* (de même doublement dégénérées) (figures 4.11 et 4.12).
+
+Figure 4.11Figure 4.12
+
+Le diagramme d’énergie ci-dessus confère à l’orbitale 1uu (liaison π : axe internucléaire dans plan nodal) un
+caractère moins liant que l’orbitale 5σ^ à cause d’un recouvrement plus faible. Cela s’explique par une contribution
+séparée des orbitales atomiques 2s et 2p.
+
+Afin d’évaluer le degré de véracité de ce diagramme d’énergie, le calcul de l’ordre de liaison en est un bon
+indicateur. Il fait le lien entre les orbitales moléculaires et le nombre de liaisons entre atomes. Il permet d’évaluer la
+nature de la liaison (ou de la non-liaison) entre deux atomes et aussi parmi différents diagrammes d’énergie
+d’envisager le plus probable. Il se calcule par la formule :
+
+\begin{equation} \mathrm{l}=1 / 2 \times\left(\mathrm{n}-\mathrm{n}^*\right) \end{equation}
+
+où n est le nombre d’électrons liants et n* le nombre d’électrons antiliants.
+
+Ici n = 10 et n* = 2, le résultat est de 4, ce qui signifie l’existence d’une liaison quadruple entre les deux atomes de
+carbone.
+
+4.2.4.4 Cas réel mais hypothétique de la « molécule de dicarbone »
+
+Le diagramme ci-dessus des niveaux d’énergie des orbitales moléculaires à partir des orbitales atomiques de l’atome
+de carbone ne tient pas compte du fait que les orbitales 2s et 2p non dégénérées entre elles sont très proches les
+unes des autres et interagissent.
+
+Le seuil d’interaction est estimé à un écart de 1155 kj.mol-1. Or ici les énergies des orbitales 2s et 2p sont évaluées
+respectivement à 1849 et 1136 kj.mol-1.
+
+Par conséquent les quatre orbitales 2s et 2py se combinent pour donner les quatre orbitales σ sous la forme 2s-2py
+principalement pour 4 \sigma_u^*, 5 \sigma_g et 6 \sigma_u^* et plus modestement pour 3σ^ Ces orbitales
+atomiques contribuent ensemble à la formation des orbitales σ. La conséquence est une faible stabilisation de
+l’orbitale moléculaire ^u mais surtout une forte déstabilisation de l’orbitale moléculaire 5σg (figure 4.13).
+
+Figure 4.13
+
+Les interactions entre les orbitales 3σg et 5σ^ apparaissant à la lecture du premier diagramme, provoquent une
+
+Les interactions entre les orbitales 3σg et 5σ^ apparaissant à la lecture du premier diagramme, provoquent une
+stabilisation de la première et une déstabilisation de la seconde, d’où une inversion avec Il y a aussi une interaction
+entre 4σ^* et 6σ^* mais plus faible.
+
+Ce nouveau diagramme est donc une conséquence de la combinaison des orbitales entre 2s et 2py pour donner
+4σ^* et 5σ^ orbitales intermédiaires entre les orbitales constituantes d’origine. Cela signifie que les orbitales
+atomiques 2s et 2p sont d’énergies très proches et les orbitales moléculaires résultantes sont des « mélanges » de
+caractère s et p, c’est la théorie de l’hybridation développée par Pauling en 1931 (figure 4.14).
+
+figure
+
+Il ressort aussi de ce schéma qu’une orbitale σ liante est paire (g) et qu’une orbitale π liante est impaire (u).
+
+Enfin les effets liant et antiliant les plus intenses correspondent à des orbitales atomiques constituantes de l’orbitale
+moléculaire d’énergies voisines ; ici c’est le cas puisqu’il s’agit d’une hypothétique molécule de dicarbone.
+
+L’ordre de liaison l est de 2 (n = 8 et n* = 4), ce qui suppose l’existence d’une liaison double entre atomes de
+carbone ; cette conclusion apparaît plus vraisemblable, compte tenu de la chimie de l’atome de carbone.
+
+4.2.4.5 Liaison covalente chez l’atome de carbone tétraédrique
+
+L’atome de carbone a donc ses quatre électrons périphériques localisés répartis de la manière suivante : un dans
+l’orbitale (n = 2, l = 0, ml = 0, ms = + 1/2) donc de type s et trois dans les trois orbitales (n = 2, l = 1, ml = +1, ms
+= + 1/2, n = 2, l = 1, ml = 0, ms = + 1/2, n = 2, l = 1, ml = -1, ms = +1/2) de type p. C’est l’état de valence
+correspondant à l’écriture 1s2 2s1 2p3 ou mieux1s2 2s1 2px
+
+1, différent de l’état fondamental 1s2 2s2 2p2.
+
+1 2py
+
+1 2pz
+
+Cela signifie qu’un électron de l’orbitale (n = 2, l = 0, ml = 0, ms = -1/2) est passé dans l’orbitale (n = 2, l = 1, ml =
+-1, ms + 1/2). C’est la promotion de valence. L’énergie consommée par cette transition est neutralisée par un gain
+en stabilité issu des quatre liaisons possibles.
+
+En conclusion, les électrons concernés occupent des orbitales de type s et de type p, ce qui va donner des
+recouvrements différents lors de la formation de liaisons covalentes avec d’autres atomes, donc des liaisons
+covalentes différentes, or ce n’est pas le cas !
+
+En fait il y a combinaison linéaire des quatre orbitales du niveau 2 : 2s, 2px, 2py et 2pz, au double niveau spatial et
+énergétique, pour donner quatre orbitales hybrides identiques et directionnelles nommées sp3, faisant des angles
+entre elles de 109°28’. C’est l’hybridation, théorie élaborée en 1931 par Pauling, qui fait partie intégrante de la
+formation de liaison dans le cadre de la théorie du lien de valence.
+
+L’hybridation de n orbitales atomiques donne n orbitales hybrides.
+
+Hybridation au niveau spatial : chacune de ces quatre orbitales est dissymétrique avec un grand lobe positif (distance
+de densité maximale proche de 75 pm) et un petit lobe négatif (distance de densité maximale proche du noyau ~ 20
+pm) et est orientée de manière tétraédrique (en quatre directions, au lieu de trois avec les orbitales de base).
+
+Le grand lobe de chacune d’entre elles est dirigé vers un sommet du tétraèdre (figure 4.15). Cette configuration
+tétraédrique est celle de plus basse énergie en augmentant les énergies de liaison et en diminuant les énergies de
+répulsion.
+
+Figure 4.15
+
+Ce recouvrement dit frontal (car selon le même axe) se fait avec les orbitales s d’atomes d’hydrogène dans le cas du
+méthane ou avec les orbitales sp3 d’autres atomes de carbone dans le cas des alcanes, comme l’éthane H3C-CH3
+(figure 4.16).
+
+Figure 4.16
+
+Hybridation au niveau énergétique : les quatre orbitales atomiques hybridées obtenues sont de même énergie, donc
+dégénérées et telles que : 2s < sp3 < 2p. Il apparaît que la force de la liaison ainsi formée est supérieure à celle d’une
+liaison σ ou celle d’une liaison π. Il est alors question de liaisons covalentes simples de type σ. Les liaisons C-H et
+C-C ont des valeurs d’énergie respectivement de 411 et de 346 kJ.mol-1, valeurs situées près des valeurs maximum.
+
+Les liaisons (C-H), C-F, C-O, (C-C), C-N, C-Cl et C-Br, couramment rencontrées, ont des énergies de (411),
+485, 360, (346), 304, 327 et 285 kJ.mol-1. Il ressort de cette liste que plus les atomes sont volumineux, plus
+l’énergie de liaison est faible.
+
+4.2.4.6 Liaison covalente chez l’atome de carbone non tétraédrique (i)
+
+Il existe aussi l’hybridation sp2 expliquant la formation de liaisons covalentes doubles. Dans ce cas les quatre
+orbitales du niveau 2 : 2s, 2px, 2py et 2pz se combinent partiellement. En effet seules les trois premières sont
+concernées pour donner trois orbitales hybridées sp2 dégénérées faisant entre elles des angles de 120° et seule
+l’orbitale 2pz reste intacte mais joue un rôle cependant (figures 4.17 et 4.18).
+
+figureFigure 4.17
+
+Avec un autre atome de carbone il y a un double recouvrement : celui frontal de deux orbitales sp2 pour former une
+liaison σ et celui latéral (selon deux axes parallèles) des deux orbitales 2pz pour donner une liaison π (lettre grecque
+pi) (figure 4.19).
+
+Figure 4.19
+
+Les deux orbitales atomiques 2pz donnent deux orbitales moléculaires (de symétrie cylindrique torique), qui sont les
+orbitales frontières (figure 4-20). L’une est dite liante notée πιι (HOMO : orbitale moléculaire la plus haute occupée),
+car d’énergie basse, plus basse que celles des orbitales atomiques 2pz et contenant les électrons π localisés. L’autre
+est dite antiliante notée (LUMO : orbitale moléculaire la plus basse inocuppée) ou d’énergie haute, plus haute que
+celles des orbitales atomiques initiales (figure 4.21).
+
+Figure 4.20Figure 4.21
+
+Il y a création de liaisons covalentes doubles (σ + π) avec mises en commun de quatre électrons (deux fois deux).
+L’association de ces deux liaisons confère à l’ensemble une certaine rigidité.
+
+L’énergie de cette double liaison C=C est de 602 kJ.mol-1, alors que celles de C=O et C=N sont de 799 et de 615
+kJ.mol-1 (pour mémoire : liaison C-H : 411 kJ.mol-1 et C-C : 346 kJ.mol-1).
+
+4.2.4.7 Liaison covalente chez l’atome de carbone non tétraédrique (il)
+
+Il existe aussi l’hybridation sp expliquant la formation de liaisons covalentes triples. Seules les orbitales 2s et 2py
+sont concernées pour donner deux orbitales hybri-dées sp dégénérées (figure 4.22) et les orbitales 2px et 2pz restent
+intactes.
+
+Figure 4.22
+
+Avec un autre atome de carbone il y a un triple recouvrement : celui frontal de deux orbitales sp pour former une
+liaison σ avec deux orbitales et σ^* et celui doublement latéral des quatre orbitales 2px et 2pz pour donner deux
+liaisons π (avec deux orbitales dégénérées aussi bien les deux liantes πχ et contenant les quatre électrons π localisés
+que les deux antiliantes et : figure 4.23).
+
+Figure 4.23Figure 4.24
+
+Il y a création de liaisons covalentes triples (σ + 2π) avec mises en commun de six électrons (trois fois deux : figure
+4.24).
+
+L’énergie de cette triple liaison C - C est de 835 kJ.mol-1, alors que celle de C -N est de 887 kJ.mol-1.
+
+4.2.4.8 Force de la liaison covalente
+
+• Liaison covalente entre atomes de carbone :
+
+Un recouvrement important, par le fait que les deux orbitales atomiques concernées proviennent d’atomes identiques
+donc de même énergie, favorise une liaison covalente forte et donc une molécule stable. Il apparaît que recouvrement
+orbitalaire et longueur de liaison sont inversement liés. Cela est logique, qui dit recouvrement important, dit liaison
+covalente forte, donc liaison covalente courte. Ainsi le recouvrement décroit dans l’ordre sp > sp2 > sp3 > > p alors
+que la liaison carbone-carbone croit dans l’ordre C - C (120 pm) < C=C (134 pm) < C-C (154 pm).
+
+La relation empirique Dn = D1 -71 log n vérifie assez bien cette progression avec D1 longueur de la liaison simple et
+n ordre de la liaison. Ce dernier (pouvant être un entier ou fractionnaire dans le cas de la résonance) se calcule par la
+demi-différence entre le nombre d’électrons liants et le nombre d’électrons antiliants. Aussi pour n = 2 et D1 = 154
+pm1 la relation donne D2 = 133 pm (au lieu de 134 pm).
+
+Plus l’ordre de liaison est grand, plus la liaison est courte et forte.
+
+Dans le cas de l’atome de carbone la longueur de cette liaison est proportionnelle au caractère p de l’hybridation (ou
+inversement proportionnelle au caractère s de celle-ci). Pour les hybridations sp, sp2 et sp3 les proportions sont
+respectivement 50 %, 66 % et 75 % (50 %, 34 % et 25 %). Autrement dit l’accroissement du recouvrement s
+provoque un raccourcissement de la liaison carbone-carbone.
+
+• Liaison covalente entre un atome de carbone et un autre atome différent :
+
+Les orbitales atomiques sont d’énergies différentes, c’est l’atome le plus électronégatif qui a les niveaux d’énergie les
+plus bas et les électrons liants y sont plus stables et par conséquent les orbitales moléculaires ressemblent, en énergie,
+aux orbitales atomiques de cet atome.
+
+Il peut y avoir des orbitales moléculaires non liantes d’énergies proches de celles des orbitales atomiques des atomes
+constitutifs et qui portent les doublets non liants. Ce sont des orbitales qui ne contribuent pas directement au lien
+entre atomes (vues avec la théorie du lien de valence).
+
+Voyons le cas de la liaison double entre un atome de carbone (électronégativité selon Pauling de 2.55) et un atome
+d’oxygène (électronégativité de 3.44), elle fait intervenir deux électrons de l’atome de carbone (un de l’orbitale 2p
+non hybridé et un d’une des trois orbitales hybridées sp2, les deux autres étant intégrés dans deux autres liaisons
+covalentes) et six électrons de l’atome d’oxygène (2 dans l’orbitale 2s, 2 dans une orbitale 2p et un dans chacune
+des deux autres 2p). Cependant le diagramme d’énergie possède deux orbitales non liantes np, g et ns, u
+correspondant aux doublets d’électrons
+
+£ p, g s, u -Γ
+
+non liants de l’atome d’oxygène (issues des orbitales pleines 2s et une 2p). Il résulte de la combinaison des orbitales
+entre sp et une des deux 2p des atomes respectivement de carbone et d’oxygène (orbitales atomiques sp2 et 2p
+d’énergies très proches) pour donner 3σg et 4ou* (figure 4.25) et d’autre part entre 2p et l’autre 2p respectivement
+des atomes de carbone et d’oxygène pour donner ^u et 2π^.
+
+Figure 4.254.2.4.9 Liaison covalente chez l’atome de carbone non tétraédrique (ni)
+
+Lorsqu’il a été question de l’hybridation sp2, l’exemple le plus fréquent est la double liaison entre deux atomes de
+carbone comme dans l’éthène ou éthylène CH2=CH2. Il est utile de s’intéresser au cas des chaînes carbonées
+cycliques dérivées du benzène C6H6.
+
+Ils consistent en des cycles hexagonaux à six atomes de carbone, ces derniers pouvant être disposés :
+
+soient avec alternance de doubles et simples liaisons entre atomes de carbone (ce qui donnent deux longueurs de
+liaisons différentes, respectivement de 134 et 154 pm) ; c’est la structure proposée par Kékulé en 1865 inspiré de
+l’ouroboros (figure 4-26). Puis en 1872 il commence à parler de résonance avec l’existence de deux formes
+isomères en permutant les doubles et simples liaisons carbone-carbone.
+Figure 4.26
+
+soient avec six liaisons de longueurs identiques (ce qui donnent une valeur comprise entre 134 et 154pm). La
+
+vérité n’est pas loin puisqu’en 1929, la seule et unique valeur de 140 pm fut déterminée par Lonsdale.
+
+Comment expliquer cette particularité, tout en tenant compte des quatre électrons disponibles dans le niveau n = 2
+chez l’atome de carbone ? Selon les travaux de Pauling résumés dans son livre The nature of the chemical bond en
+1939, chaque atome de carbone est hybridé sp2 expliquant la formation de trois orbitales hybridées sp2 faisant entre
+elles des angles de 120° et ayant un recouvrement avec celles de deux atomes de carbone voisin et celle de l’atome
+d’hydrogène.
+
+Seule l’orbitale 2pz reste intacte et s’associe avec ses équivalentes voisines, pour former six orbitales moléculaires
+dont trois liantes de type π (π^, et π^) et trois antiliantes de type π* (π4ιι*, π5ιι* et π^*). Les 6 électrons π sont dans
+les 3 orbitales moléculaires liantes π (figure 4.27).
+
+Figure 4.25
+
+C’est en 1899 que Thiele suggère une délocalisation des six électrons π, provenant d’une mésomérie permanente. Il
+est question de conjugaison cyclique, c’est-à-dire que si deux électrons π sont entre les atomes de carbone 1 et 2,
+une fraction de seconde plus tard ils sont entre les atomes de carbone 2 et 3 et ainsi de suite. En 1923 apparaît la
+notation de Davidson-Shortland, suggérant la délocalisation des six électrons π par un cercle (figure 4.28).
+
+Figure 4.28
+
+Par conséquent les six liaisons entre atomes de carbone apparaissent équivalentes, ni simples, ni doubles. Cette
+délocalisation des électrons π (figure 4.29) stabilise le benzène par rapport à une structure qui aurait ses 6 électrons
+π figés (3 fois 2). Cette stabilisation représente un gain énergétique Er de 150 kJ.mol-1 de la structure à électrons
+délocalisés par rapport à celle avec les trois liaisons doubles statiques (figure 4.30).
+
+Figure 4.29Figure 4.30
+
+La délocalisation concerne aussi bien les cycles uniquement carbonés, à 4n+2 électrons π selon la règle de Hückel
+de 1931, aussi valable pour les hétérocycles comme le pyrolle (où interviennent des électrons non liants présents soit
+sur un atome d’azote, soit sur un atome d’oxygène, pour les plus fréquents : figure 4.31).
+
+Figure 4.314.2.4.10 Conjugaison
+
+Elle est présente dans des composés chimiques disposant d’orbitales π avec des électrons π délocalisés. Il y a alors
+plusieurs représentations ou mésomères.
+
+Par conséquent les termes délocalisation, résonance, mésomérie et conjugaison sont très souvent associés, car l’un
+ne va pas sans l’autre.
+
+La conjugaison concerne dans tous les cas la nécessité d’une alternance :
+
+entre liaisons carbone-carbone simples et doubles (ou triples),
+entre liaisons carbone-carbone doubles et simples avec doublet d’électrons non liants,
+entre liaisons carbone-carbone doubles et simples avec orbitale atomique vide.
+
+En 1931, Hückel mis au point une méthode, depuis améliorée de nombreuses fois, permettant de prévoir les
+diagrammes d’énergie des molécules concernées et en particulier les orbitales possédant des électrons π. En effet
+une des premières approximations de Hückel est le fait qu’il ne faut considérer que les orbitales moléculaires π, les
+autres de type σ étant trop basses pour interférer.
+
+Cela revient à dire que séparément les orbitales moléculaires σ forment le squelette rigide donnant sa forme à la
+molécule et les secondes, celles de type π, correspondant aux orbitales moléculaires frontières occupée (HO) et
+vacante (BV). Par extension la connaissance de ces dernières peut être un outil concernant des tendances de
+réactivité des molécules concernées.
+
+4.2.4.10.1 Cas d’un composé à liaison double seule
+
+Dans l’éthène CH2=CH2, les orbitales moléculaires π frontières sont une de type ^u liante et occupée (la plus haute
+occupée ou HO) et une de type 2π^ antiliante et vide (la plus basse vacante ou BV). Il faut remarquer que le
+caractère antiliant de la seconde orbitale est plus marqué que la caractère liant de la première orbitale (figure 4.32).
+
+Figure 4.324.2.4.10.2 Cas d’un composé à liaisons doubles conjuguées
+
+C’est le cas du butadiène ou butan-1,3-diène, les orbitales moléculaires π frontières dites de Hückel sont une liante,
+occupée paire πg (HO) et une antiliante impaire πιι vide (BV), sachant que les quatre électrons affectés aux orbitales
+π occupent les deux orbitales π les plus basses dont l’orbitale HO (la plus stable des deux est impaire u et l’autre
+pair g).
+
+Figure 4.33Figure 4.34
+
+Ces dernières (1πu/2πg : HO) sont stabilisées donc d’énergies plus basses que celles d’un composé à liaison double
+seule, cette stabilisation est une conséquence de la délocalisation des électrons π chez les composés à liaisons
+doubles conjuguées, elle correspond à un gain Er de 15 kJ.mol-1 par rapport au butan-1,3-diène non délocalisé
+(figures 4.33 et 4.34).
+
+Dans le cas d’un composé cyclique à liaisons doubles conjuguées, les six électrons affectés aux orbitales π occupent
+les trois orbitales les plus basses avec deux dans l’orbitale de parité u puis quatre dans celles légèrement supérieures
+en énergie doublement dégénérées HO de parité g (figure 4.25). Ces dernières sont plus fortement stabilisées donc
+d’énergies plus basses que celles d’un composé à liaisons doubles conjuguées ; cela donne un gain de 150 kJ.mol-1
+du à l’énergie de délocalisation.
+
+4.2.4.10.3 Cas d’un composé à doublets non liants
+
+Très souvent c’est la contribution (de l’ordre de 92 %) des doublets d’électrons non liants qui stabilise l’orbitale
+moléculaire liante la plus stable. Le gain d’énergie apporté par la délocalisation de l’ordre de 60 à 120 kJ.mol-1
+apparaît moins important que celui du benzène.
+
+En ce qui concerne la pyridine, l’aromaticité est assurée par les cinq atomes de carbone et l’atome d’azote du cycle
+donnant les six électrons π. Une des orbitales de l’azote est dans le plan de la molécule et n’assure aucun
+recouvrement d’où le qualificatif de non liante. Pour le pyrrole, l’aromaticité est permise grâce aux doublets non liants
+de l’atome d’azote et les quatre atomes de carbone du cycle (figure 4.35).
+
+Figure 4.354.3 Deuxième approche : la molécule
+
+Inconsciemment, la notion de molécule est apparue dans ce qui précède. Cela semble inévitable car parler de liaison
+covalente nécessite parfois une extension vers l’au-delà de celle-ci ou un champ de vision plus large, à savoir la
+molécule.
+
+4.3.1 Introduction
+
+C’est en 1811 qu’Avogadro a commencé à parler de molécules, notion confirmée par Perrin en 1911 ! La molécule
+apparaît comme un assemblage d’atomes unis par des liaisons covalentes mais rien n’empêche que d’autres liaisons
+existent de manière extérieure.
+
+Après l’étude de la liaison covalente en tant qu’entité isolée, l’organisation dans l’intégralité de la molécule est à
+aborder aussi bien au niveau comptable en quelque sorte avec la structure de Lewis qu’au niveau spatiale avec la
+géométrie de Gillespie. Quitte à revoir plus tard le comportement de la liaison covalente au sein de la molécule et des
+déséquilibres qu’elle peut subit…
+
+4.3.2 Structure de lewis 4.3.2.1 Utilisation
+
+Il n’y a rien de péjoratif que d’utiliser le qualificatif de comptable, mais il faut tenir lors de la représentation d’une
+molécule une comptabilité rigoureuse et des électrons de valence et des liaisons covalentes. Et encore en ce qui
+concerne les électrons, la distinction entre électrons liants et électrons non liants ou libres va voir le jour.
+
+En 1916, Lewis émet comme principe de base : la règle de l’octet. Tout atome se doit d’acquérir huit électrons de
+valence dans sa couche électronique externe ou couche de valence, afin d’acquérir la même structure que le gaz
+noble le plus proche, mais dans la molécule. Par atome, ici, il faut entendre ceux qui font partie du club de l’atome de
+carbone.
+
+Gage de stabilité de la molécule ainsi constituée, puisque les gaz nobles ont la réputation d’être inertes et de rester à
+l’état monoatomique, majoritairement, malgré quelques exceptions comme le krypton et le xénon.
+
+Exemple :
+
+Pour l’atome de carbone, dans la couche la plus extérieure de type L, l’atome de carbone, ayant déjà quatre
+électrons, peut admettre 4 liaisons covalentes. La valence, notion introduite en 1852par Frankland désignant
+le nombre de liaisons existant à partie d’un atome, est égale à 4 (figure 4.36). Ainsi il a la structure du néon,
+gaz noble le plus proche de numéro atomique : 10.
+
+Figure 4.36
+
+Contre exemple :
+
+Petite entorse à la règle, elle concerne seulement l’atome d’hydrogène qui possède un électron de valence. Il
+n’est pas question de recevoir sept électrons supplémentaires. Il doit en acquérir un autre pour saturer la
+seule couche de valence occupé K et a une valence de 1. Bilan : deux électrons en final, donc c ‘est la règle
+du duet.
+
+La structure de Lewis apporte une idée de la disposition des liaisons covalentes. Mais non de la géométrie.
+
+En conclusion la part belle est faite aux doublets d’électrons liants donc à la liaison covalente mais le rôle du (ou des)
+doublet(s) non liant(s) ou libre(s) n’est pas à négliger.
+
+En effet certains atomes ont dans leur couche de valence des électrons non affectés aux liaisons covalentes, tels les
+atomes d’azote, d’oxygène, de soufre… Cela est du au fait que pour respecter la règle de l’octet, des électrons ne
+vont pas créer des liaisons covalentes.
+
+Mais rien n’interdit à ces électrons de participer à d’autres types de liaisons dites extra-moléculaires, à savoir
+
+extérieures à la molécule.
+
+Exemple :
+
+Pour l’atome d’azote, il y a cinq électrons dans sa couche de valence. Il lui manque donc trois électrons pour
+remplir la couche de valence L. Il y a création de trois liaisons covalentes, d’où sa valence égale à 3. Ce qui
+fait six électrons. Il reste deux électrons qui ne participent à aucune liaison covalente ; ce sont deux électrons
+non liants formant un doublet non liant ou libre.
+
+La structure de Lewis montre la répartition des doublets liants (symbolisés par un tiret -) et non liants (par ‘‘) dans la
+molécule.
+
+Exemples :
+
+le méthane CH4 (1667-Shirley : figure 4.37). (L’atome de carbone, non représenté, est situé à l’intersection
+
+des tirets.)
+Figure 4.37
+
+le méthanol CH4O ou CH3OH (1661-Boyle : figure 4.38).
+
+Figure 4.38
+
+la méthanamine CH5N ou CH3NH2 (1849-Wurtz figure 4.39).
+
+Figure 4.39
+
+Il peut alors être question de liaison chimique intramoléculaire telle la liaison
+
+covalente (_) ou extra-moléculaire (—) telle la liaison hydrogène (révélée par Moore
+
+et Winmill en 1912) selon le cas (figure 4.40).
+
+Figure 4.404.3.2.2 Mise en commun chez les autres atomes
+
+À partir de la notion de valence, celles de l’atome d’hydrogène, d’azote et de carbone sont respectivement de 1, 3
+et 4.
+
+Autres exemples :
+
+Comme les halogènes :
+
+l’atome de fluor F (Z = 9) a 7 électrons dans la couche de valence, ce qui donne une liaison covalente et
+
+trois doublets non liants,
+
+l’atome de chlore Cl (Z = 17) a de même 7électrons, ce qui donne une liaison covalente et trois doublets
+
+non liants,
+
+l’atome de brome Br ( Z = 35), par analogie avec les deux atomes précédents, a une liaison covalente et
+
+trois doublets non liants,
+
+l’atome d’iode I (Z = 53) de même a une liaison covalente et trois doublets non liants. Les halogènes ont
+
+une valence de 1.
+Comme les chalcogènes (terme tombé en désuétude, mais tellement pratique pour procéder à un classement)
+:
+
+l’atome d’oxygène O (Z = 8) a 6 électrons, ce qui donne deux liaisons covalentes et deux doublets non
+
+liants,
+
+l’atome de soufre S (Z = 16) a 6 électrons aussi dans sa couche de valence, ce qui donne deux liaisons
+
+covalentes et deux doublets non liants.
+Les chalcogènes ont une valence de 2.Comme les pnictogènes (terme très oublié !), dont le premier
+représentant est l’atome d’azote :
+
+l’atome de phosphore P (Z = 15) a 5 électrons ce qui donne trois liaisons covalentes et un doublet non-
+
+liant.
+Les pnictogènes ont une valence de 3.Pour mémoire l’atome de carbone appartient aux groupes des
+cristallogènes.4.3.2.3 Liaison covalente multiple
+
+Covalent est le qualificatif pour une présence matérielle entre les deux atomes, assurée par des partenaires
+longuement évoqués ci-dessus : les électrons. Si elle se dit simple, ce n’est pas en termes de compréhension mais au
+sens qu’elle n’est pas multiple. À savoir qu’elle résulte de la mise en commun de deux électrons dans le premier cas
+et de quatre à six électrons dans le second cas. Tout cela se fait entre atomes provenant principalement de la partie
+droite du tableau périodique des éléments, excepté l’atome d’hydrogène.
+
+En effet ces atomes comme les atomes d’azote, d’hydrogène, d’oxygène pour ne citer que les plus fréquents peuvent
+difficilement gagner ou perdre des électrons pour donner naissance à des ions afin de satisfaire la règle du duet (pour
+l’atome d’hydrogène) ou de l’octet (pour les autres atomes). Rien n’est impossible et l’ion nitrure N3-, l’ion oxyde
+O2-, l’ion hydrure H- existent ; mais leurs énergies d’ionisation et leurs affinités électroniques ont des valeurs
+supérieures à celle du carbone en ce qui concerne la première et voisines de celle du carbone (excepté l’atome
+d’azote) en ce qui concerne la seconde. Face à l’atome de carbone, ces autres atomes ont un comportement loin
+d’être ionique à 100 % ; cependant rien ne permet d’affirmer que la liaison est cova-lente à 100 %. D’autres critères
+comme l’électronégativité peuvent faire en sorte que la liaison soit le siège de charges électriques partielles
+symbolisées par δ+ et δ-.
+
+D’où cette mise en commun pour créer dans le cas le plus simple une liaison covalente simple (à deux électrons, un
+électron provenant de chaque atome), mais aussi une liaison covalente double (à quatre électrons, deux électrons
+provenant de chaque atome) ou une liaison covalente triple (à six électrons, trois électrons provenant de chaque
+atome). Il y a de la marge pour affirmer que ces doublets d’électrons partagés soient équidistants des deux atomes
+concernés.
+
+Exemples :
+
+le méthanal ou formaldéhyde CH2O (1855- Boutlerov : figure 4.41).
+
+Figure 4.41
+
+l’éthène ou éthylène C2H4(1669-Becher : figure 4.42).
+
+Figure 4.42
+
+le benzonitrile ou cyanobenzène C-H5N (1844-Fehling : figure 4.43). (Les atomes d’hydrogène sur le cycle
+
+benzénique ne sont pas représentés.)
+Figure 4.434.3.2.4 Résonance ou mésomérie
+
+Application directe de la théorie du lien de valence ou de la liaison de valence, en lien avec la conjugaison, c’est le
+déplacement d’électrons de liaisons multiples ou de doublets non liants dans une chaîne carbonée pour donner des
+structures différentes ou canoniques (mais avec le même enchaînement d’atomes) appelées formes de résonance.
+
+Autrement dit il y a existence de plusieurs formules de Lewis à partir de la même structure.
+
+Il faut tenir compte de l’électronégativité des atomes impliqués (surtout pour les charges adjacentes) dans
+l’élaboration d’une forme canonique. Ces dernières n’ont pas le même poids, une est dite majoritaire.
+
+Pour la déterminer, il faut tenir compte :
+
+du respect de la règle de l’octet,
+de l’électronégativité,
+de l’apparition de charges.
+
+Aucune des structures n’est exacte, la vraie ou hybride de résonance est intermédiaire entre toutes, il y a alors
+délocalisation de doublets électroniques provenant de liaisons π ou de doublets non liants.
+
+Exemples :
+
+le butadiene C4H6 (1886 - Armstrong : figure 4.44).
+
+Figure 4.44
+
+Les longueurs des liaisons entre atomes de carbone sont de 136 pm pour C_1 C_2 et C_3 C_4 et 148 pm
+pour C_2 C_3, au lieu de 134 pm et 154 pm , donc ni double, ni simple liaison. Cela donne respectivement 89
+\% pour C_1 C_2 et C_3 C_4 et 45 \% pour C_2 C_3 de caractère \pi.
+
+le propènal ou acroléine \mathrm{C}_3 \mathrm{H}_4 \mathrm{O} ou
+
+\mathrm{CH}_2=\mathrm{CH}-\mathrm{C}(=\mathrm{O}) \mathrm{H} (figure 4.45).
+
+Figure 4.45
+
+La longueur de la double liaison entre atome de carbone et atome d’oxygène est de 124pm1 c’est-à-dire de
+l’ordre de grandeur de la double liaison carbone=oxygène. Ce qui veut dire que la forme majoritaire est la
+première, mais rien n’exclut que la seconde forme intervienne dans la réactivité.
+
+l’acide éthanoïque \mathrm{C}_2 \mathrm{H}_4 \mathrm{O}_2
+
+(1597-Libavius: figure 4.46)..
+
+Figure 4.46
+
+La longueur de la double liaison entre atome de carbone et atome d’oxygène est de 124 pm et celle de la
+simple liaison entre atome de carbone et atome d’oxygène est de 137 pm1 donc pour la seconde ni double
+liaison (123 pm), ni simple liaison (143 pm). Cela donne 70 % pour cette liaison de caractère π (figure 4.47).
+
+Figure 4.47
+
+Les longueurs de liaison covalente entre deux atomes A et B ont été évaluées par la relation :
+
+\begin{equation} r_{A B}=r_A+r_B-7 \times(\Delta X)^2 \end{equation}
+
+où ΔΧ est la différence d’électronégativité selon Pauling.
+
+Plus il y a de formes de résonance, plus le composé organique est stable, car l’énergie de la molécule est abaissée.
+
+Il est question d’énergie de résonance, différence d’énergie entre :
+
+celle des structures extrêmes ou canoniques, qui peuvent être elles-mêmes différentes, mais c’est celle d’énergie
+
+inférieure qui a la plus grande contribution, et où les électrons y sont figés,
+
+celle de la forme hybride, qui est forcément plus basse et où les électrons y sont délocalisées.
+
+Exemple :
+
+Chez le benzène, où il y a résonance dans le cycle hexagonal, le gain d’énergie est évalué à 150 kJ.mol’1.
+Cette valeur se déduit de la différence entre l’énergie nécessaire à l’hydrogénation du benzène en
+cyclohexane qui est de 208.0 kJ.mol’1 et la triple énergie nécessaire à l’hydrogénation du cyclohexène en
+cyclohexane qui est de 3 x 119.5 kJ.mol’1. Dans le premier cas cette énergie correspond à un triplet de
+doubles liaisons délocalisées et dans le second cas à trois fois une double liaison localisée.
+
+Le problème est de reconnaitre la structure de résonance d’énergie la plus basse. La notion de charge formelle peut
+aider ; c’est la charge qu’aurait un atome si la liaison était parfaitement covalente. Elle se calcule par la formule :
+
+F = V - L -1/2 P
+
+où F est la charge formelle, V le nombre d’électrons de valence, L le nombre d’électrons des doublets non liants et P
+le nombre d’électrons présents dans les liaisons covalentes.
+
+Exemples :
+
+le propènal (figure 4.48).
+
+Figure 4.48
+
+l’acide éthanoïque (figure 4.49).
+
+Figure 4.49
+
+La structure de résonance considérée la plus stable est celle qui a les charges formelles les plus faibles et qui affecte
+aux atomes des charges formelles conformes à leurs électronégativités.
+
+Exemples :
+
+le propènal, laforme 1 apparaît d’énergie inférieure à la forme 2, elle-même inférieure à la 3 (à cause de
+
+l’électronégativité prononcée de l’atome d’oxygène incompatible avec la charge formelle de +1).
+
+l’acide éthanoïque, même conclusion, si ce n ‘est que la forme 2 n’a rien d’impossible et ne peut donc être
+
+négligée.
+
+Dans les deux cas, les autres formes ne sont que minoritaires et non pas inexistantes.
+
+4.3.3 Géométrie de Gillespie
+
+Datée de 1957, Gillespie a élaboré la méthode VSEPR pour prédire la géométrie des molécules. Le principe de
+base est la théorie de la répulsion des paires électroniques des couches de valence ou valence shell electron pair
+repulsion. Considérant les doublets d’électrons qu’ils soient liants ou non liants comme des charges électriques,
+l’objectif est d’occuper l’espace en minimisant les interactions de type répulsif.
+
+En voici le mode d’emploi :
+
+la règle n° 1 est l’atome central qui sert de référence. C’est le point de départ de la structure de Lewis.
+la règle n° 2 est le fait que les doublets liants et non liants occupent une sphère dont le noyau de l’atome est le
+
+centre.
+
+la règle n° 3 est le fait que les doublets liants ou les doublets non liants occupent le plus d’espace et sont les plus
+éloignés les uns des autres. De plus le volume occupé par un doublet non liant est supérieur à celui occupé par un
+doublet liant, ce qui entraîne une diminution des angles de liaison s’il y a présence de doublet(s) non liant(s).
+
+la règle n° 4 tient compte des doublets non liants qui s’écartent le plus possible des doublets liants. Ainsi par
+répulsion décroissante, cela donne : doublet non liant -doublet non liant > doublet non liant – doublet liant > doublet
+liant – doublet liant. L’explication provient du fait que les doublets non liants sont plus proches de l’atome que les
+doublets liants.
+
+la règle n° 5 précise que les liaisons multiples sont équivalentes à un doublet d’électrons liants.
+
+Dans un premier temps, tout dépend du nombre total D de doublets liants σ (donc à l’exclusion des doublets liants
+π) et de doublets non liants. D permet de déterminer la géométrie de base (tableau 4.50) mais pas forcément
+effective.
+
+Tableau 4.50DGéométrie de baseAngle2Linéaire180°3Plane trigonale120°4Tétraédrique109°30’5Bipyramidale
+à base triangulaire3 χ 120° 2 χ 90°6Bipyramidale à base carrée ou octaédrique6 χ 90°7Bipyramidale à base
+pentagonale5 χ 72° 2 χ 90°
+
+Dans un second temps (tableau 4.51), en se basant sur la règle n° 3, il faut envisager la répartition doublets
+liants/doublets non liants notée ici c/l, sachant que : c + l = D.
+
+Tableau 4.51Dc/lGéométrie effective22/0Linéaire33/0Plane trigonale32/1Plane coudée en
+V44/0Tétraédrique43/1Pyramidale à base triangulaire42/2Plane coudée en V55/0Bipyramidale à base
+triangulaire54/1Disphénoïde53/2Plane en T ou en Y52/3Linéaire66/0Bipyramidale à base carrée65/1Pyramidale à
+base carrée64/2Plane carrée
+
+En chimie organique, les atomes de carbone, d’azote, d’oxygène au sein de molécules ont quatre doublets soient
+liants, soient répartis entre liants et non liants, puisqu’ils ont le même nombre quantique principal n (n = 2). La
+géométrie de base associée est le tétraèdre. Cependant il est nécessaire d’étudier le couple c/l pour préciser la
+géométrie.
+
+Exemples :
+
+pour l’atome de carbone, la géométrie effective est le tétraèdre car le couple associé est 4/0. L’exemple de
+
+base est le méthane CH4.
+
+pour l’atome d’azote, ce sont trois doublets liants et un doublet non liant (de type 3/1), le tétraèdre subit la
+
+mutation en pyramide à base triangulaire, le doublet non liant occupant le quatrième sommet. L’atome
+d’azote est lié à trois atomes par des doublets liants et le doublet non liant simule le tétraèdre.
+
+pour l’atome d’oxygène, ce sont deux doublets liants et deux doublets non liants (type 2/2), le tétraèdre
+
+subit la mutation en structure coudée plane, les deux doublets non liants occupant les troisième et le
+quatrième sommets. L’atome d’oxygène est lié à deux atomes par des doublets liants et les deux doublets non
+liants reconstituent le tétraèdre ou ce qu’il en reste.
+
+D’après la règle n° 5, la liaison covalente multiple est considérée comme un seul doublet liant.
+
+Exemples :
+
+dans le cas où autour d’un atome de carbone il y a deux liaisons covalentes doubles comme le dioxyde de
+carbone CO2 ou une triple et une simple comme dans l’éthyne H-C=C-H, cela revient à dire que D vaut 2.
+C’est une géométrie linéaire (angle de 180 °: type 2/0).
+
+dans le cas où il s’agit d’une liaison covalente double et deux liaisons covalentes simples, alors c’est une
+
+géométrie plane trigonale (D = 3) comme dans l’éthène H2C=C-H2(type 3/0).
+
+dans le cas où autour d’un atome d’azote il y a une liaison covalente simple et une liaison covalente
+double, il s’agit d’une géométrie plane coudée comme dans H-N=CH-CH3 (D = 3, c/l = 2/1 car il y a un
+doublet libre sur l’azote).
+4.4 Liaison ionique
+
+Elle résulte de la récupération ou de la perte d’électron(s) entre atomes des colonnes de droite et de gauche du
+tableau périodique des éléments. Les premiers se transforment en anions et les seconds en cations, avec apparition
+de forces d’interactions coulombiennes. Par conséquent il est nécessaire que l’affinité électronique qui produit le
+premier et l’énergie d’ionisation qui produit le second soient énergétique-ment favorables, c’est-à-dire que le coût en
+énergie ne soit pas trop élevé.
+
+Pour un cation, l’idéal est une énergie d’ionisation faible ainsi qu’une affinité électronique et pour un anion une énergie
+d’ionisation élevée ainsi que l’affinité électronique.
+
+Exemples :
+
+l’atome de sodium1 respectivement 496 et 53 kJ.mol’1, donne un cation Na+,
+l’atome de chlore, respectivement 1250 et 350 kJ.mol-1, donne un anion Cl-,
+
+La liaison ionique est électrostatique donc non directionnelle.
+
+À partir de la courbe d’énergie proposée par Morse en 1929 (figure 4.52), il apparaît qu’il y a pour une distance
+précise notée r entre ions un minimum d’énergie totale Et. Cette dernière est la résultante entre énergies de répulsion
+Er entre ions de même signe et énergies d’attraction Ea entre ions de signes opposés. À la liaison ionique (qui n’est
+rarement ionique à 100 %, mais le seuil de 50 % est communément admis pour considérer une liaison ionique) est
+associée une énergie comprise entre 60 à 100 kJ. mol-1. Quantitativement elle est inversement proportionnelle à la
+distance entre les ions.
+
+Figure 4.52
+
+Le nombre d’électrons mis en jeu sera fixé aussi par la règle du duet ou de l’octet.
+
+Exemples :
+
+un en plus pour les atomes d’halogènes (comme le chlore et le brome), qui ont déjà sept électrons dans leur
+
+couche de valence,
+
+un en moins pour les atomes d’alcalins (comme pour le sodium), qui ont un électron dans leur couche de
+
+valence,
+
+deux en plus pour les atomes de chalcogènes (comme pour l’oxygène et le soufre) qui ont six électrons
+
+dans leur couche de valence,
+
+deux en moins pour les atomes d’alcalino-terreux (commepour le magnésium), qui ont deux électrons dans
+
+leur couche de valence.
+
+À noter que la valence s’en trouve modifier, puisqu’elle progresse d’une unité pour un ion positif (tel l’atome d’azote
+de 3 à 4) et diminue d’une unité pour un ion négatif (tel l’atome d’oxygène de 2 à 1).
+
+Mais l’atome de carbone est peu concerné par ce type de liaison ; ne serait-ce que par les valeurs d’énergie
+d’ionisation et d’affinité électronique respectivement de 1090 et 122 kj.mol-1 intermédiaires entre les valeurs
+extrêmes citées ci-dessus. Mais que l’atome de carbone se serve d’intermédiaires réactionnels cationiques ou
+anioniques est une autre histoire…
+
+4.5 Fil rouge (III)
+
+Rappel des épisodes précédents :
+
+En 1912, le prix Nobel de Chimie fut attribué à Victor Grignard pour la raison suivante : for the discovery of the
+so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry.
+
+Bref bilan sur l’atome de magnésium…
+
+Le fait d’avoir une énergie d’ionisation de 737.7 kJ.mol-1 et une affinité électronique quasi nulle montre la tendance
+de cet atome à former un ion positif comme l’ion magnésium Mg2+. Mais rien n’est définitivement ionique…
+
+Enfin son électronégativité est de 1.31 (échelle de Pauling), comparativement à celle de l’atome de carbone de 2.55.
+
+Qu’en est-il dans le réactif de Grignard ou organomagnésien ? Tout d’abord il faut savoir que c’est un composé
+organique qui possède un atome d’halogène noté X (F pour fluor, Cl pour chlore, Br pour brome et I pour iode), un
+atome de magnésium Mg et dont la formule générale est du type R-Mg-X (où R désigne une chaîne carbonée).
+
+D’ordinaire les atomes de carbone, compte tenu de l’électronégativité des hété-roatomes voisins, portent une charge
+partielle positive δ+ et ont plutôt tendance à devenir des carbocations. Dans un organomagnésien la liaison atome de
+carbone - atome de magnésium étant fortement polarisée (mais non ionique uniquement à 35 %), l’atome de carbone
+lié au magnésium devient porteur d’une charge partielle négative δ-. En fait il y a deux formes mésomères (figure
+4.53).
+
+Figure 4.53
+
+Revenons à l’atome de magnésium. Il apparaît qu’en ce qui le concerne dans un organomagnésien à l’état solide, la
+règle de l’octet n’est pas satisfaite. Il ne possède que quatre électrons de valence. En sachant que sa préparation se
+fait dans un solvant comme le diéthyléther CH3-CH2-O-CH2-CH3 ou C2H5-O-C2H5 (en général S) et que ce
+dernier possède deux doublets non liants sur l’atome d’oxygène, il est possible d’envisager une double fixation par
+l’intermédiaire de deux molécules de l’éther (figure 4.54). Ainsi la règle de l’octet est satisfaite.
+
+Figure 4.54
+
+En 1929, Schlenk, père et fils, montrèrent qu’un organomagnésien, en solution, est le siège d’un équilibre dit de
+Schlenk. Il se fait entre l’organomagnésien R-Mg-X et l’organomagnésien mixte R-Mg-R, où le solvant est présent
+sous la forme R-MgS2-X ou R-MgS2-R (S est le solvant) :
+
+\begin{equation} 2 \mathrm{R}-\mathrm{Mg}-\mathrm{X} \longleftrightarrow \mathrm{R}-\mathrm{Mg}-
+\mathrm{R}+\mathrm{MgX}_2 \end{equation} 4.6 Épilogue 4
+
+L’entité molécule n’a plus de secret ; la manière dont les atomes sont présents a maintenant une explication. Mais
+suffit-elle ? Ne serait-ce que le terme volontairement choisi d’entité qui montre que le centre d’intérêt est la catégorie
+« molécule » prise isolément. Vers 1850, Comte affirme savoir pour prévoir, afin de pouvoir. Le savoir sur la
+molécule, c’est fait ! Prise isolément, ses atomes et donc leurs électrons ont leur mise en scène statique pour le
+moment car rien ne vient les perturber puisque la molécule est prise en tant qu’entité. Mais cette harmonie résistera-
+t-elle si elle est mise en présence ne serait-ce que de congénères identiques ! Comme a dit César en -49 alea jacta
+est ou alors comme Dancourt en 1764plus on est de fous plus on s’amuse !
+
+5. Les effets électroniquesJean-Louis Migot5.1 Prologue 5 : importance
+
+La cinquième partie met en évidence que le passage d’une molécule carbonée vers une autre, en s’aidant
+d’une autre molécule organique ou pas, dépend alors des propriétés électroniques de toutes ces molécules
+présentes. Ces propriétés électroniques présentes in situ ou se développant ex situ ou ex nihilo (ou d’un peu
+plus que rien mais guère plus !) vont être la clé de ce rite de passage qu’est la réaction chimique. L’examen
+approfondi des propriétés électroniques des partenaires initiaux, quels qu’ils soient, permet la prévision du
+résultat final, et aussi de quantifier son succès.
+
+Savoir pour prévoir, afin de pouvoir. Maintenant il faut prévoir, mais quoi donc ! Avant d’aborder l’aspect
+pratique où les connaissances sont mises à contribution, il est sage d’anticiper une chance de réussite afin de
+préserver et temps et moral ! Mais n’étant pas devin, une extrapolation constructive du savoir s’impose. Aller au-
+delà des connaissances théoriques c’est une saine démarche mais sur quel terrain faut-il s’engager ? Des liens
+existent entre savoir et pouvoir et c’est le prévoir qui est généralement sensible aux influences, qui peut sembler très
+fragile mais des guides peuvent faire passer de l’incertain au probable. Ces guides sont les effets électroniques qui
+sont potentiellement présents, souvent isolément endormies et collectivement actifs.
+
+5.2 L’électronégativité et la polarité
+
+Rappel : c’est l’aptitude (notée X) d’un atome à attirer les électrons dans une liaison covalente. Plus elle est proche
+de la limite supérieure plus l’atome est électronégatif c’est à dire de plus en plus d’attracteur d’électrons. Il existe
+principalement deux méthodes d’évaluation, dont les valeurs vont de 0.70 à 4.00 pour celle de Pauling et de 0.99 à
+4.42 pour celle de Mulliken (corrélation entre ces deux échelles : figure 5.1).
+
+C’est le cas de l’atome de fluor, le plus électronégatif (3.98/4.42). L’atome de carbone est à 2.55/2.67 ; l’atome
+d’oxygène à 3.44/3.21 ; l’atome d’azote à 3.04/3.08 ; l’atome d’hydrogène à 2.20/2.10.
+
+Figure 5.1
+
+L’électronégativité n’est pas une constante. Par exemple celle de l’atome de carbone dépend:
+
+L’électronégativité n’est pas une constante. Par exemple celle de l’atome de carbone dépend:
+
+de l’hybridation; elle augmente avec le caractère s de l’hybridation; dans le méthane \mathrm{X}_{\mathrm{C}}
+(2.48) \approx \mid \mathrm{X}_{\mathrm{H}}(2.20) avec 25 \% de s, dans l’éthène \mathrm{X}_{\mathrm{C}}
+(2.66)>\mathrm{X}_{\mathrm{H}} avec 33 \% de s et dans l’éthyne \mathrm{X}_{\mathrm{C}}
+(2.99)>\mathrm{X}_{\mathrm{H}} avec 50 \% des.
+
+du groupe ; ainsi dans l’iodométhane \mathrm{CH}_3 \mathrm{I} \mathrm{X}_{\mathrm{C}}
+
+<\mathrm{X}_{\mathrm{t}} et dans l’iodotrifluorométhane \mathrm{CF}_3
+\mathrm{IX}_{\mathrm{C}}>\mathrm{X}_{\mathrm{r}}
+
+Le tableau 5.2 donne quelques valeurs d’électronégativité associées à divers groupes présents. Celle-ci augmente
+aussi avec le caractère s croissant de l’hybridation : 2.30 pour le groupement
+\mathrm{CH}_3\left(\mathrm{sp}^3\right), 3.00 pour \mathrm{C}_6 \mathrm{H}_5\left(\mathrm{sp}^2\right) et
+3.30 pour \mathrm{CN}(\mathrm{sp}) ou avec l’électronégativité des atomes voisins : 2.30 pour \mathrm{CH}_3,
+3.00 pour \mathrm{CCl}_3 et 3.35 pour \mathrm{CF}_3.
+
+Tableau 3.4Électronégativité de groupes (échelle de
+Pauling)CH3C2H5CCl3CF3CNC6H5NH2OHNO22.302.303.003.353.303.002.803.403.40
+
+La polarité d’une liaison chimique covalente est liée soit à l’électronégativité des atomes différents constituant la
+liaison covalente ou soit à la présence de substituants différents liés à des atomes identiques de la liaison covalente.
+La liaison covalente devient polaire c’est à dire que les électrons sont déplacés vers l’atome le plus électronégatif qui
+est affecté d’une charge négative partielle et à l’opposé à l’autre atome correspond une charge positive partielle. La
+notation correspondante, introduite par Ingold en 1926, est respectivement δ- et δ+.
+
+Il y a cependant quelques exceptions tel le monoxyde de carbone où l’atome de carbone, pourtant le moins
+électronégatif, a la charge partielle négative \delta et l’atome d’oxygène la charge partielle positive \delta^{+}.
+
+La polarité, donc la différence d’électronégativités, crée un moment dipolaire avec effet permanent calculable par la
+formule:
+
+\begin{equation} \mu_0=\delta \times \mathrm{e} \times \mathrm{d}_{\mathrm{AB}} \end{equation}
+
+avec:
+
+\delta pourcentage de caractère ionique, compris entre 0 et 1 , e charge élémentaire de l’électron (valant 1.6 \times
+10^{-19} \mathrm{C} ), \mathrm{d}_{\mathrm{AB}} longueur de la liaison entre les atomes A et B en mètre.
+
+L’unité de moment dipolaire est le Coulomb.mètre ou \mathrm{C} \times \mathrm{m}, mais cependant l’unité la plus
+commode à utiliser est le Debye, sachant que 1 Debye =3.33 \times 10^{-30} \mathrm{C} \times \mathrm{m}.
+
+Exemples
+
+pour la liaison simple C-Cl : 1,57Debye et la liaison simple C-H: 0,4 Debye,
+pour la liaison simple C-O : 0,75 Debye et la liaison double C = O : 2,30 Debye.
+
+5.3 La polarisabilité et le moment dipolaire induit
+
+C’est l’approche d’un réactif qui modifie la position des électrons dans la liaison covalente et celle-ci est dite
+polarisable mais de manière temporaire. Il y a acquisition d’un moment dipolaire induit, cela concerne aussi bien les
+molécules polaires que non polaires. La polarisabilité est donc l’aptitude d’une liaison covalente à modifier sa
+polarisation lors d’une réaction chimique ; c’est un effet temporaire.
+
+Il y a deux cas de figures :
+
+action d’un champ électrique extérieur :
+
+si initialement la molécule est apolaire : moment dipolaire induit, polarisabilité et polarisation par induction (Debye).
+si initialement la molécule est polaire : moment dipolaire permanent + moment dipolaire induit, polarisabilité et
+
+polarisation par orientation (selon la direction du champ électrique extérieur : Keesom).
+
+action d’un champ intérieur :
+si initialement les molécules sont apolaires : existence d’un moment dipolaire instantané par dispersion (London).
+
+La polarisabilité (tableau 5.3) augmente avec la taille des atomes ; ceci s’explique par le fait que l’attraction électron-
+noyau de l’atome diminue quand la distance électron-noyau de l’atome augmente.
+
+Tableau 5.3LiaisonC-ClC-BrC-ILongueur (en pm)178193214Polarisibilité relative1.01.42.2
+
+Elle évolue dans le même sens que la multiplicité de la liaison covalente (électrons π plus disponibles que électrons
+σ).
+
+Elle dépend aussi de l’écart entre l’orbitale moléculaire BV ou LUMO et celle HO ou HOMO. À un écart faible
+correspond une déformation du nuage électronique donc une polarisabilité non négligeable. Cette dernière est
+inversement proportionnelle à l’écart d’énergie entre ces deux niveaux. À l’opposé à un écart important, la
+polarisabilité devient faible, vu l’extension du nuage électronique.
+
+5.4 Les forces de van der waals 5.4.1 Définitions
+
+Ce sont les interactions entre molécules, soient attractives entre charges électriques partielles de molécules polaires
+ou non, soient répulsives assurant la cohésion de la matière. Leur existence fut suggérée dès 1873 par Van der
+Waals.
+
+Il y a donc l’interaction électrique attractive (tableau 5.4) :
+
+entre dipôles permanents. Ces forces entre molécules polaires ont été formulées en 1912 par Keesom. L’énergie
+
+de cette interaction est inversement proportionnelle à la distance, soit élevée à la puissance trois dans le cas de
+molécules parallèles, soit élevée à la puissance six dans le cas de molécules en rotation. Sa portée est courte et de
+valeur moyenne de l’ordre de 0.5 à 3.0 kJ.mol-1. Il faut savoir qu’elle est inversement proportionnelle à la
+température et s’annule à haute température, cela s’explique par l’agitation thermique croissante. Concrètement ces
+interactions expliquent le point d’ébullition élevé de certains composés organiques polaires.
+
+entre dipôle permanent - dipôle induit. Ce sont les forces de Debye. La polarisabilité est déterminante. L’énergie
+de cette interaction est inversement proportionnelle à la distance élevée à la puissance six, donc portée très courte et
+de valeur moyenne de 0.02 à 0.5 kJ.mol-1.
+
+entre dipôles instantanés. Ce sont les forces de London, résolues mathématiquement par ce dernier en 1937. Elles
+
+existent entre molécules apolaires comme les alcanes et s’expliquent par le fait que ces molécules n’ont pas en
+moyenne une polarisation ; mais à un instant précis deux molécules apolaires peuvent engendrer interactivement une
+polarisation instantanée. Cette interaction dite de dispersion est aussi inversement proportionnelle à la distance élevée
+à la puissance six, donc de portée très courte, de valeur moyenne de l’ordre de 0.5 à 30 kJ.mol-1.
+Tableau 5.4Proportions comparées des trois termes de l’interaction attrative de Van der WaalsMolécules%
+Keesom% Debye% LondonEnergie de Van der Waals kj.mol-
+1CO0.0060.000399.990.64CH4001001.50HCl95863.40CH3Cl248684.00NH3349576.20H2O6972417.30
+
+Il y a aussi l’interaction électrique répulsive, basée selon le principe de Pauli. Elle est quantitativement importante
+pour de faibles distances entre molécules, inversement proportionnelle à la distance élevée à la puissance douze, par
+exemple lors de collisions.
+
+5.4.2 La liaison hydrogène
+
+Selon Pauling, révélée pour la première fois par Moore et Winmill en 1912 puis décrite plus complètement par
+Latimer et Rodebush en 1920, suite à des travaux non publiés d’Huggins en 1919, la liaison hydrogène est un cas
+
+particulier de force de Van der Waals.
+
+Elle résulte de l’influence entre une molécule polaire comme l’eau, un alcool, une amine… et une molécule
+polarisable. Un atome noté B chargé δ- de cette dernière subit une interaction avec un atome d’hydrogène H chargé
+δ+ de la molécule polaire, cela suppose d’avoir deux atomes fortement électronégatifs, l’un noté A relié à l’atome
+d’hydrogène de la molécule polaire et l’autre noté B présent dans la molécule polari-sable et possédant un doublet
+d’électrons non liants (figure 5.5a et b).
+
+Figure 5.5aFigure 5.5b
+
+Si ces trois atomes A, H et B contribuent, à partir de trois orbitales atomiques, à la formation de trois orbitales
+moléculaires, cela donne deux orbitales HO. La première HO, la plus basse, montre son caractère liant par un bon
+recouvrement A-H-B (avec A > B > H) entre les orbitales atomiques de ces trois atomes. La seconde HO A-.-B
+(A = B et H = Φ) est plutôt non liante (car d’énergie proche des orbitales atomiques initiales). La troisième BV* (A-
+H-B, avec B > A > H), d’énergie supérieure, s’avère antiliante (figure 5.6).
+
+Figure 5.6
+
+Cette interaction s’avère non négligeable, vu la taille de l’atome d’hydrogène et la distance très faible entre la
+molécule polaire et la molécule polarisable de l’ordre de 200 à 260 pm. Sa valeur moyenne va de 5 à 20 kJ.mol-1
+selon l’atome concerné : de l’atome de soufre à l’atome d’oxygène (figure 5.7).
+
+Figure 5.7>
+
+Il est alors question d’association intermoléculaire ; cependant au niveau intra-moléculaire, la liaison hydrogène peut
+se faire entre un atome d’hydrogène d’une liaison polarisée et un atome appartenant à une liaison polarisable dans la
+même molécule, à condition que la géométrie soit favorable (figure 5.8).
+
+Figure 5.85.5 L’effet inductif
+
+Développé par Lewis et Ingold, il consiste en un déplacement des électrons σ de la liaison covalente en tenant
+compte de l’électronégativité des atomes ou groupements d’atomes voisins.
+
+Il y a les effets inductifs donneur et attracteur (tableau 5.9) :
+
+dans le premier cas, celui des électrodonneurs (effet +I) :
+
+les atomes métalliques comme le magnésium ou les groupements alkyls…
+
+dans le second cas, celui des électroattracteurs (effet -I) :
+
+les atomes d’halogènes, l’atome d’oxygène ou le groupement hydroxyle OH…Tableau 5.9+ I forts+ I faibles- I
+forts- I
+faiblesNH2NHRNR2NHC(=O)RORNO2C≡NNH3
+(phényle)OHOR(R = groupement alkyl)
+
++C(=O)OHC(=O)ORC(=O)RSO3HFClBrIC6H5
+
++CF3NR3
+
+L’effet inductif augmente avec l’écart d’électronégativité des atomes de la liaison. Il se propage dans la chaîne
+carbonée, mais s’atténue rapidement :
+
+\begin{equation} \mathrm{CH}_3->-\mathrm{CH}_2-\gg \mathrm{CH}_2-\ggg-\mathrm{F} \end{equation}
+
+Il peut aussi s’additionner, s’amplifier avec la ramification d’une chaîne carbonée ou la multiplicité de celle-ci (tableau
+5.10).
+
+Tableau 5.10Avec la longueur de la chaîne carbonée : \begin{equation \mathrm{CH}_3->-\mathrm{CH}_2
+\mathrm{~F}<\mathrm{CH}_3-\gg-\mathrm{CF}_2 \mathrm{H}<\mathrm{CH}_3-\ggg-\mathrm{CF}_3
+\end{equation Avec le nombre de groupements de même nature : \begin{equation} \mathrm{CH}_3-
+
+\mathrm{CH}_2-\mathrm{CH}_2->-\mathrm{F}<\left(\mathrm{CH}_3\right)_2-\mathrm{CH}-\gg-\mathrm{F}
+\end{equation} Avec le nombre d’atomes de même nature : \begin{equation} \mathrm{CH}_3-<-\mathrm{CH}_2-
+\mathrm{CH}_3<\mathrm{CH}_3-\ll-\mathrm{CH}\left(\mathrm{CH}_3\right)_2<\mathrm{CH}_3-\lll-
+\mathrm{C}\left(\mathrm{CH}_3\right)_3 \end{equation}Avec l’isomérie de chaîne linéaire ou ramifiée :
+\begin{equation} \mathrm{CH}_3->-\mathrm{CH}_2 \mathrm{~F}<\mathrm{CH}_3-\gg-\mathrm{CF}_2
+\mathrm{H}<\mathrm{CH}_3-\ggg-\mathrm{CF}_3 Avec la multiplicité d’une liaison carbone-carbone :
+\begin{equation} \mathrm{CH}_3->-\mathrm{CH}_2-\mathrm{CH}_3<\mathrm{CH}_3-\gg-
+\mathrm{CH}=\mathrm{CH}_2<\mathrm{CH}_3-\ggg-\mathrm{C} \equiv \mathrm{CH} \end{equation Avec la
+géométrie ou la présence d’hétéroatome : \begin{equation} \mathrm{CH}_3->-\mathrm{C}_6
+\mathrm{H}_5<\mathrm{CH}_3-\gg-\mathrm{CH}_2=\mathrm{CH}_2<\mathrm{CH}_3-\ggg-\mathrm{C}
+\equiv \mathrm{CH}<\mathrm{CH}_3-\ggg>-\mathrm{C} \equiv \mathrm{~N} \end{equation}
+5.6 L’effet mésomére
+
+Introduit par Ingold en 1938, il consiste en un déplacement des électrons π dans les molécules à liaison(s) double(s)
+ou triple(s) ou des électrons appartenant à des doublets non liants sur des hétéroatomes.
+
+De même il y a les effets mésomères donneur et attracteur (tableau 5.11) :
+
+Dans le premier cas, celui des électrodonneurs (effet +M) : les atomes d’halogènes ou les groupements ayant des
+
+hétéroatomes à doublets non liants comme les groupements amino NH2 ou hydroxyle OH…
+
+Dans le second cas, celui des électroattracteurs (effet -M) : les groupements (par l’intermédiaire de l’atome de
+carbone, qui a un comportement de carbocation) ayant des liaisons multiples comme les groupements nitrile C=N,
+acide C(=O)-OH ou amide C(=O)-NH2.
+
+Il est inversement proportionnel à l’électronégativité et se propage dans la chaîne carbonée où il y a alternance de
+liaisons simple(s) et multiple(s).
+
+\begin{equation} \mathrm{CH}_3-\mathrm{CH}=\mathrm{CH}-\mathrm{CH}=\mathrm{CH}-\mathrm{F}
+\longleftrightarrow \mathrm{C}^{-} \mathrm{H}_3=\mathrm{CH}-\mathrm{CH}=\mathrm{CH}-
+\mathrm{CH}=\mathrm{F}^{+} \end{equation}
+
+Cet effet explique la résonance qui assure de la stabilité d’une molécule. Plus il y a de formes de résonance, plus la
+molécule est stable. De plus l’effet mésomère l’emporte sur l’effet inductif.
+
+Tableau 5.11+ M-
+MONO2NHRC(=O)RORC(=O)ORIC(=O)OHRC=NNH2C(=O)ROHClNR2NHC(=O)RC(=O)RBr(R =
+groupement alkyl)F
+5.7 L’aspect cinétique ou le comment…
+
+Il ressort de tout ce qui précède que les migrations électroniques vont être le moteur de la réaction chimique. Sous
+l’influence de ces pouvoirs potentiels qui ne demandent qu’à être réveillés, les électrons σ ou π ou non liants vont
+assurer les mutations prévues. Cet aspect microscopique va être abordé grâce à la cinétique de la réaction chimique,
+cette dernière va permettre d’élaborer un mécanisme, à savoir la manière dont les liaisons chimiques se défont et se
+refont et aussi à quelles vitesses ruptures ou associations ont lieu.
+
+Soyons plus quantitatif, cette vitesse instantanée v peut se référer à l’apparition d’un produit ou à la disparition d’un
+réactif. Cependant elle est associée à la concentration de l’un ou de l’autre, mais le plus souvent à celle(s) du ou des
+réactif(s). C ‘est à partir de données expérimentales que Van’t Hoff proposa cette formule :
+
+\begin{equation} \mathrm{v}=\mathrm{k} \times[\text { ractif1 }]^{\mathrm{n} 1} \times[\text { ractif2
+}]^{\mathrm{n} 2} \times \ldots, \end{equation}
+
+où k est la constante de vitesse et n1, n2… les ordres partiels des réactifs et la somme de ceux-ci est l’ordre global
+
+de la réaction n. Les ordres partiels ne sont pas forcément les coefficients stoechiométriques.
+
+Exemples :
+
+réaction de saponification d’ordre global 2:
+
+\begin{equation} \begin{aligned} & \mathrm{R}-\mathrm{COOR}_1+\mathrm{HO}^{-} \rightarrow
+\mathrm{R}-\mathrm{COO}^{-}+\mathrm{R}_1-\mathrm{OH} \\ & \text { vitesse }=k\left[\mathrm{R}-
+\mathrm{COOR}_1 \text { ou ester }\right]\left[\mathrm{HO}^{-}\right] \end{aligned} \end{equation}
+
+réaction d’ordre global 2:
+
+\begin{equation} & \mathrm{CH}_3 \mathrm{OCH}_3 \rightarrow \mathrm{CH}_4+\mathrm{HCHO} \\ & \text
+{ vitesse }=k\left[\mathrm{CH}_3 \mathrm{OCH}_3\right]^2 \end{aligned} \end{equation}
+
+Pourquoi la concentration ? tout est question de collisions entre molécules et il apparaît évident que l’abondance des
+collisions augmente avec l’abondance des molécules présentes simultanément.
+
+Cet ordre global dont la détermination ne peut être qu’expérimentale, est égal la plupart du temps à 1 ou à 2 (parfois
+aussi 0 : tableau 5.12) :
+
+Ordre 1 : la vitesse ne dépend que d’un seul réactif, la décroissance par rapport à la concentration de ce dernier
+étant exponentielle et le temps de demi-réaction (c’est-à-dire le temps où la concentration du réactif est égale à la
+moitié de la concentration initiale) est constant. C’est le cas de la substitution nucléophile SN1.
+
+Ordre 2 : la vitesse peut dépendre de la concentration d’un seul réactif élevée au carré ou des concentrations de
+
+deux réactifs, la décroissance est alors hyperbolique et le temps de demi-réaction variable. C’est le cas de
+l’élimination E2.
+Tableau 5.12Réaction d’ordre 0Réaction d’ordre 1Réaction d’ordre 2Équation simplifiée : A —» BA —» B2
+A —» BLoi de vitesse (v = d[A]/dt) : v = kv = k X [A]v = k X [A]2Loi d’évolution (t = 0 : [A] = [A]o) : [A] - [A]o
+= -k X tln ([A]/[A]o) = -k X t1/[A] - 1/[A]o = k χ tTemps de demi-réaction (t1/2 : [A] = [A]o/2) : t1/2 =
+[A]o/(2k)t1/2 = ln2/kt1/2 = 1/([A]o X k)
+
+L’énergie d’activation (notée Ea : figure 5.13), présentée en 1889 par Arrhénius, est la grandeur déterminante pour
+comprendre le comment de l’existence d’une réaction chimique ; c’est l’énergie cinétique minimale afin de combattre
+les répulsions entre les électrons des divers réactifs et ainsi permettre le choc entre deux molécules réactives. Ces
+dernières peuvent être soient nucléophiles, soient électrophiles pour donner des intermédiaires réactionnels que sont
+les carbocations ou les carbanions ou les radicaux.
+
+Figure 5.135.7.1 Réactif nucléophile et réactif électrophile
+
+La nucléophilie et l’électrophilie, termes introduits par Ingold en 1929, expriment la tendance à créer une liaison
+covalente entre espèces chimiques par échange de doublet d’électrons parfois non liants :
+
+la nucléophilie est l’aptitude d’un réactif attiré par les sites appauvris en électrons. Il est donc lui-même riche en
+électrons. Ce sont parfois des anions (groupement hydroxyle HO-…) ou alors des molécules possédant des doublets
+non liants (ammoniac NH3…).
+
+l’électrophilie est l’aptitude d’un réactif attiré par un site riche en électrons. Il est donc lui-même pauvre en
+
+électrons. Ce réactif se transforme parfois en composé intermédiaire carbocationique. C’est le cas du chlorométhane
+CH3Cl qui donnera le cation CH3+. Autre exemple l’acide nitrique HNO3 ayant pour structure de Lewis H-O-N+
+(=O)-O- pouvant céder l’ion électrophile NO2+ ou N+(=O)2.
+
+La comparaison entre espèces nucléophiles (notés NU) ou électrophiles (notés EL) se détermine à partir des lois de
+vitesse. Une échelle de classement (tableau 5.14) des espèces nucléophiles a été proposée en 1953 par Swain et
+Scott et celle des espèces électrophiles en 1999 par Parr.
+
+Tableau 5.14Nucléophilie (atomeen
+
+gras)ÊlectrophilieCH3OHoF3.86F-2.7Cl3.67CH3C(=O)O-4.3Br3.4oCl-4.4I3.o9NH35.5SO22.o1Br-5.8CS21.64CH
+HS-8.o
+
+Puisqu’il s’agit très souvent de charges électriques et d’interactions électriques, il est question de contrôle de charge
+dans l’aboutissement d’une réaction, correspondant aux interactions les plus favorables, à l’opposé du contrôle
+orbitalaire, plus fréquent. Ces deux contrôles font intervenir les orbitales frontières (révélées par Fukui en 1952),
+c’est-à-dire l’orbitale haute occupée HO et l’orbitale basse vacante BV de chaque molécule.
+
+Le contrôle de charge (schéma de droite) intervient où les interactions HV-BO de deux molécules sont
+disproportionnées et se réduisent à celle du type BV (EL ou acide)- HO (NU ou base). Il se forme alors une orbitale
+plus stable que la HO de NU (le nucléophile), constituée majoritairement de celle-ci et minoritairement de la BV de
+EL (l’électrophile). Les deux électrons de la HO de NU se trouvent dirigées vers la BV de EL (figure 5.15 a et b).
+
+Figure 5.15 (a)Figure 5.15 (b)5.7.2 Carbanion et carbocation
+
+Ce sont des intermédiaires réactionnels de durée de vie très courte apparaissant temporairement dans une réaction
+chimique en plusieurs étapes.
+
+Leur durée de vie est liée aux valeurs des énergies d’activation des étapes ; en général si l’énergie d’activation
+nécessaire à son apparition est faible, alors sa vitesse d’apparition est grande.
+
+Ils sont de deux types :
+
+Le carbanion (terme introduit par Wallis et Adams en 1933) est un anion (donc nucléophile) dont la charge - est
+-, CH3-C=C-…, ce qui revient à dire que l’atome de carbone possède
+
+portée par un atome de carbone comme CH3
+un doublet non liant et satisfait la règle de l’octet, d’où une certaine stabilité. Il est d’autant plus stable qu’il est
+substitué par des groupements à effet inductif attracteur ou alors par la délocalisation d’électrons π ou alors par le
+pourcentage croissant de caractère s de l’hybridation (tableau 5.16). Au niveau géométrique dans le cas d’un atome
+de carbone tétragonal (3/1 selon la géométrie de Gillespie), il adopte une structure tétraédrique déformée pointue,
+car la répulsion entre le doublet non liant et les doublets liants est maximum pour l’hybridation sp3.
+Tableau 5.16Atome de carboneTétragonalTrigonalDigonalFormule
+généraleR3CHR2C=CR2RC=CR4236.525Hybridation3 sp3sp2spPourcentage de caractère
+s253350GéométrieCsp3Csp2Csp
+
+le carbocation (dont l’historique s’est étalé de 1899 avec Stieglitz à Meerwein en 1922) est un cation (donc
+
+électrophile) dont la charge + est portée par un atome de carbone comme un groupement alkyl tel CH3+, CH2=CH-
+C+H-CH3… ; par conséquent deux électrons sont manquants et la stabilité s’avère médiocre. Il est d’autant plus
+stable qu’il est substitué par des groupements à effet inductif donneur Au niveau géométrique, il adopte une structure
+plane trigonale (3/0). Lorsque que la substitution fait intervenir un cycle benzénique, le carbocation intermédiaire dit
+de Wheland (ou dérivé du cation cyclohexadiényle, évoqué en 1942) ou complexe σ instable par sa perte
+d’aromaticité (selon la règle de Hückel) est cependant stabilisé par résonance (figure 5.17).
+Figure 5.17
+
+Pour les groupements carbonés comme CH3, les énergies d’ionisation et les affinités électroniques ont pour valeurs
+respectivement en kJ.mol-1 949 et 752. Alors que les groupements azotés comme NH2 et oxygénés comme OH ont
+pour valeurs respectivement 1075, 1254 et 74, 176. Il en ressort que l’atome de carbone dans une chaîne carbonée
+(groupement CH3) a plus facilement tendance à devenir un carbocation que les atomes d’azote que d’oxygène. Et
+qu’à l’opposé la tendance à devenir un carbanion est beaucoup moins favorisée.
+
+5.7.3 Radical
+
+Un radical libre (terme introduit par Laurent vers 1850) est un atome ou un groupement d’atomes possédant un
+
+électron célibataire (par conséquent nucléophile), stabilisé par effet inductif donneur (figures 5.18 et 5.19). Son
+apparition peut être photochimique (avec une longueur d’onde dans le visible ou l’ultraviolet, pour apporter une
+énergie proche de l’énergie d’activation ou de l’énergie de liaison). Au niveau géométrique, il adopte généralement
+une structure tétraédrique quasiment plane.
+
+Cela confère à cette structure une grande réactivité donc une augmentation de la vitesse de la réaction (qui peut être
+explosive) propice à des réactions en chaîne et lui donne des propriétés chimiques (dimérisation et polymérisation) et
+magnétiques (paramagnétisme).
+
+Figure 5.18Figure 5.195.8 L’aspect thermodynamique ou le pourquoi…
+
+La thermodynamique permet d’aborder l’aspect macroscopique de la réaction chimique et ainsi d’élaborer sa
+progression en fonction des échanges d’énergie et d’entropie (dans le cas d’une réaction chimique irréversible).
+Cette vision complète celle de l’aspect cinétique qui, lui, permettre d’élaborer un mécanisme, à savoir la manière
+dont les liaisons chimiques se défont et se refont et aussi à quelles vitesses ruptures ou associations ont lieu. Le
+pourquoi après le comment !
+
+Une réaction chimique est une transformation résultant du passage d’un état chimique dit initial, mélange de réactifs, à
+un autre état chimique, dit final, mélange de produits dans l’absolu mais avec possibilité de présence de réactifs.
+
+L’état chimique final, comme l’état chimique initial, sont considérés comme des états d’équilibre, puisque les
+grandeurs physiques les caractérisant apparaissent comme constantes. Il faut se méfier des apparences ; l’état
+d’équilibre constaté macroscopiquement n’est pas forcément le cas microscopiquement. S’il y a contradiction, il est
+question d’équilibre stationnaire ou d’équilibre chimique.
+
+La notion d’état d’équilibre signifie aussi que la réaction chimique peut se faire de la gauche vers la droite ou de la
+droite vers la gauche, il est question de réaction inversible comme l’est un équilibre chimique.
+
+5.8.1 Quelques rappels de thermodynamique
+
+Une réaction chimique se fait la plupart du temps à pression constante et l’énergie échangée notée Qp est égale à la
+variation d’enthalpie (terme inventé par Dalton en 1909) de symbole H du milieu réactionnel ou enthalpie de
+réaction.
+
+Et le lien est assez aisé à faire entre enthalpie de réaction (figure 5.20) et enthalpie de liaison (ou énergie de liaison).
+La première est égale aux enthalpies de liaison des liaisons formées moins les enthalpies de liaison des liaisons
+cassées, le tout étant déterminé à une température de 25 ° C et à une pression de 1 bar (« 1 atm).
+
+Figure 5.20
+
+L’entropie S (définie par Clausius en 1865) de la réaction chimique (mesure du désordre du milieu réactionnel, donc
+à l’état microscopique) peut se faire, dans un tel système non isolé, en diminuant dans le cas d’une réaction chimique
+spontanée (ce n’est pas le cas le plus souhaitable). La condition est qu’il ait une compensation de l’entropie du milieu
+extérieur supérieure ou égale, car l’entropie totale, dite de l’univers, augmente ou est constante (c’est la condition
+pour qu’une réaction soit spontanée, c’est-à-dire se faisant d’elle-même, et respectivement irréversible ou
+réversible). Cette diminution de l’entropie revient à dire qu’il y a un accroissement de l’ordre.
+
+Enfin l’enthalpie libre G (notion introduite par Gibbs en 1873) ne s’intéresse qu’à la réaction chimique et permet de
+prévoir sa spontanéité, à condition que la variation d’enthalpie libre soit négative, c’est la condition
+thermodynamique. Elle se calcule à partir de l’enthalpie H et de l’entropie S et représente le potentiel
+thermodynamique de la réaction chimique. La température absolue T joue un rôle déterminant dans ce calcul et aussi
+dans certains cas limites.
+
+Il a été question d’équilibre, terme associé à une réaction limitée, où il y a stabilité apparente entre réactifs et
+
+produits. Alors la variation d’enthalpie libre est nulle et la réaction dite réversible.
+
+5.8.2 Acide et base de Brönsted-Lowry
+
+La notion d’acidité fut introduite en 1884 par Arrhenius puis approfondie en 1923 par Brönsted et Lowry. Cette
+vision de l’acidité concerne surtout les solutions utilisant un solvant protique (c’est-à-dire capables de céder ou
+accepter un ion H+ ou proton), comme l’eau H2O avec les ions H3O+ et HO-, l’ammoniac NH3 avec les ions
+NH4+ et NH2
+
+-… Dans le cas où le solvant est l’eau, le soluté peut être soit :
+
+un acide, à savoir un composé donneur de proton H+ ou ion hydroxonium H3O+ (état du proton H+ en solution
+aqueuse) comme l’acide éthanoïque CH3-C(=O)-OH, l’acide benzoï’que C6H5-C(=O)-OH… L’acidité dépend de
+la polarisation de la liaison qui va donner le proton H+. Cela revient à dire qu’un effet électronique attracteur (de
+type -I) ne peut qu’améliorer l’acidité.
+
+une base, à savoir un composé accepteur de proton comme l’ion éthanoate CH3-C(=O)-O-, l’aniline C6H5-NH2…
+Un effet électronique donneur (de type +I) ne peut qu’améliorer la basicité.
+
+Il est souvent question pour les composés organiques de couples acide/base, où la base est conjuguée à l’acide
+comme le couple éthanol CH3-CH2-OH/ion éthano-late CH3-CH2-O- ou le couple ion anilinium C6H5-NH3
+C6H5-NH2 ou le couple acide éthanoïque CH3-C(=O)-OH/ion éthanoate CH3-C(=O)-O-…
+
++/aniline
+
+Il existe des espèces qui, en tant que soluté, sont acide dans un couple et base dans un autre. Il est question
+d’espèce amphotère comme les acides α-aminés telle la glycine NH2-CH2-C(=O)-OH intervenant dans les deux
+couples N+H3-CH2-C(=O)-OH/ NH2-CH2-c(=o)-OH et NH2-CH2-C(=O)-OH/NH2-CH2-C(=O)-O-. À ne pas
+confondre avec une espèce amphiprotique, comme l’eau, dans le cas d’un solvant.
+
+Si l’acide est faible (faiblement dissocié), alors la base conjuguée est forte, et inversement (tableau 5.21).
+
+Tableau 5.21AcideBaseTrès
+fortHClCl-IndifférenteFortH3O+H2OIndifférenteFaibleCH3C(=O)OHCH3C(=O)O-Très faibleTrès
+faibleNH4+NH3FaibleIndifférentH2OOH-ForteIndifférentC2H5OHC2H5O-Très forte
+
+Comparons ces deux chiffres 18.00 et 4.75 ! Il s’agit des pKa des deux couples éthanol CH3-CH2-OH/ion
+éthanolate CH3-CH2-O- et acide éthanoïque CH3-C(=O)-O-/ion éthanoate CH3-C(=O)-O- ; pour faire simple, plus
+le pKa est élevé, plus l’acide du couple est faible ou alors la base du couple est forte. Dans notre cas cela signifie
+que l’ion éthanoate est une base plus faible que l’ion éthanolate. La stabilisation par résonance avec effet mésomère
+(figure 5.22) donneur +M des atomes d’oxygène explique la basicité plus faible de l’ion éthanoate.
+
+Figure 5.22
+
+Les réactions entre acide et base sont des équilibres, c’est-à-dire qu’un acide fort d’un couple réagit avec une base
+forte d’un autre couple alors que la base faible du premier couple réagit très faiblement avec l’acide faible du second
+couple. Soit la réaction est totale dans le sens très fort vers très faible ou alors il y a coexistence des quatre
+partenaires si l’écart de force n’est pas très marqué. Puisqu’il s’agit d’équilibres, ainsi ce fait le lien avec la
+thermodynamique chimique ; ici la vitesse de la réaction, autrement dit la cinétique, n’intervient pas.
+
+5.8.3 Acide et base de Lewis
+
+Ces composés portent le nom de Lewis, car c’est en 1923 qu’il en donna une définition. Ainsi :
+
+un acide de Lewis est un composé accepteur d’une paire d’électrons. La règle de l’octet n’y est pas satisfaite. Ils
+
+sont utilisés comme catalyseurs, comme dans le trifluorure de bore BF3, favorisant la formation de carbocations ou le
+chlorure d’aluminium AlCl3, utile pour l’alkylation ou l’acylation. Il est souvent associé au terme d’électrophile. Tout
+acide de Brönsted a une acidité de Lewis.
+
+une base de Lewis est un composé donneur d’une paire d’électrons. Cela procède par l’intermédiaire d’un
+hétéroatome comme l’atome d’oxygène ou l’atome d’azote Ceux-ci possèdent des doublets d’électrons non liants
+comme dans le diéthyléther CH3-CH2-O-CH2-CH3 ou dans l’ammoniac NH3… Il est lui associé au terme de
+nucléophile (tableau 5.23). Toute base de Brönsted a une basicité de Lewis.
+Tableau 5.23Base de Lewis (espèce nucléophile)Vitesse relativeCH3OH1F-500Cl-23 500Br-600 000I-26
+000 000
+
+En 1963, Pearson a introduit une classification des acides et bases de Lewis, selon les qualificatifs de durs ou de
+mous.
+
+Cette différenciation est liée, en ce qui concernent les acides, à l’affinité par rapport aux ions halogénures I-, Br-, Cl-
+et F- ; si elle se fait croissante en partant de la gauche, il s’agit d’un acide dur et inversement croissant en partant de
+la droite, c’est un acide mou.
+
+Quant au classement des bases, il se fait par déduction à partir de celui des acides sachant qu’une base dure se lie
+avec un acide dur et une base molle avec un acide mou.
+
+Concrètement, la réaction ci-dessous peut servir aussi de point de départ pour un classement d’une base B, avec
+l’ion H+ comme acide dur et l’ion méthylmercure CH3Hg+ comme acide mou :
+
+\begin{equation} \mathrm{CH}_3 \mathrm{Hg}^{+}+\mathrm{BH}^{+} \longleftrightarrow \mathrm{CH}_3
+\mathrm{HgB}^{+}+\mathrm{H}^{+} \end{equation}
+
+B est une base molle si l’équilibre est déplacé vers la droite ou une base dure si vers la gauche.
+
+Quelques exemples parmi les plus usités d’acides de Lewis durs/mous: \mathrm{AlCl}_3, \mathrm{BF}_3,
+\mathrm{SO}_3, \mathrm{C}_6 \mathrm{H}_5 \mathrm{OH} / \mathrm{CuBr}, \mathrm{I}_2 \ldots (tableau 5-
+24) et quelques exemples de bases de Lewis dures/moyennes/molles: \mathrm{F}^{-}, \mathrm{CH}_3-
+\mathrm{CH}_2-\mathrm{O}-\mathrm{CH}_2-\mathrm{CH}_3 / \mathrm{NO}_2-/ \mathrm{CN}^{-},
+\mathrm{PR}_3, \mathrm{C}_6 \mathrm{H}_6 (tableau 5.25).
+
+Tableau 5.24AcidesDuresIntermédiairesMous(R = groupementalkyl) \begin{equation} \begin{gathered}
+\mathrm{H}^{+} / \mathrm{Li}^{+} / \mathrm{Na}^{+} / \mathrm{K}^{+} \\ \mathrm{Mg}^{2+} /
+\mathrm{AlCl}_3 / \mathrm{RC}^{+}(=\mathrm{O}) \end{gathered} \end{equation} \begin{equation}
+\begin{gathered} \mathrm{Fe}^{2+} / \mathrm{Cu}^{2+} / \mathrm{Zn}^{2+} \\ \mathrm{R}_3
+\mathrm{C}^{+} / \mathrm{SO}_2 \end{gathered} \end{equation} \begin{equation} \begin{gathered}
+\mathrm{Cu}^{+} / \mathrm{Ag}^{+} / \mathrm{Hg}^{2+} \\ \mathrm{CH}_3 \mathrm{Hg}^{+} /
+\mathrm{Pd}^{2+} \\ \mathrm{Br}_2 / \mathrm{I}_2 \end{gathered} \end{equation} électronégativité0.7-1.61.9-
+2.5rayon ionique< 90 pm> 90 pmCharge \begin{equation} \geq+3 \end{equation} \begin{equation} \leq+2
+\end{equation}
+Tableau 5.25BasesDuresIntermédiairesMous(R = groupementalkyl) \begin{equation} \begin{gathered}
+\mathrm{OH}^{-} / \mathrm{RO}^{-} / \mathrm{F}^{-} / \mathrm{Cl}^{-} \\ \mathrm{CH}_3 \mathrm{C}
+(=\mathrm{O}) \mathrm{O}^{-} / \mathrm{RO}^{-} \\ \mathrm{H}_2 \mathrm{O} / \mathrm{NH}_3 \\
+\mathrm{ROH} / \mathrm{R}_2 \mathrm{O} / \mathrm{RNH}_2 \end{gathered} \end{equation}
+\begin{equation} \underset{\mathrm{Br}^{-}}{\mathrm{C}_6 \mathrm{H}_5 \mathrm{NH}_2 / \mathrm{C}_5
+\mathrm{H}_5 \mathrm{~N}} \end{equation} \begin{equation} \begin{gathered} \mathrm{H}^{-} /
+\mathrm{R}^{-} / \mathrm{I}^{-} / \mathrm{R}_3 \mathrm{P} / \mathrm{C}_6 \mathrm{H}_6 \\
+\mathrm{CN}^{-} / \mathrm{C}_2 \mathrm{H}_4 \\ \mathrm{R}_2 \mathrm{~S} \end{gathered} \end{equation}
+électronégativité3.4-4.02.1-3.0rayon ionique≈120 pm> 170 pm
+
+5.8.4 Oxydant et réducteur
+
+La réaction d’oxydation-réduction ou oxydo-réduction, étudiée dès 1772 par Lavoisier, fait intervenir au moins deux
+réactifs indissociables que sont :
+
+l’oxydant, qui est un composé accepteur d’un ou plusieurs électron(s). Il va provoquer l’oxydation de l’autre
+
+réactif,
+
+le réducteur, qui est un composé donneur d’un ou plusieurs électron(s). Il va provoquer la réduction de l’autre
+
+réactif.
+
+Il est souvent question pour les composés organiques de couples oxydant/réducteur comme le couple acide
+éthanoïque CH3-C(=O)-OH/éthanol CH3-CH2-OH ou le couple nitrobenzène C6H5-NO2/aniline C6H5-NH2.
+
+Les réactions entre oxydant et réducteur sont des équilibres, c’est-à-dire qu’un oxydant fort d’un couple réagit avec
+un réducteur fort d’un autre couple alors que le réducteur faible du premier couple réagit très faiblement avec
+l’oxydant faible du second couple. Soit la réaction est totale dans le sens très fort vers très faible ou alors il y a
+coexistence des quatre partenaires si l’écart de force n’est pas très marqué. Le classement des couples se fait à
+partir du potentiel standard en volt Eo ; c’est l’oxydant du couple de potentiel le plus élevé qui réagit avec le
+réducteur du couple de potentiel le plus faible. Plus l’écart est important, plus la réaction est totale (tableau 5.26).
+
+Tableau 5.26OxydantRéducteurE0 (en volt)\mathrm{MnO}_4^{-}\mathrm{MnO}_21.70\mathrm{MnO}_4^{-
+}\mathrm{Mn}^{2+}1.51\mathrm{Cr}_2 \mathrm{O}_7{ }^{2-}\mathrm{Cr}^{3+}1.36 \mathrm{CH}_3
+\mathrm{OH}\mathrm{CH}_40.59\mathrm{CO}_3{ }^{2-}\mathrm{C}_2 \mathrm{O}_4{ }^{2-
+}0.48\mathrm{CO}_3{ }^{2-}\mathrm{HC}(=\mathrm{O}) \mathrm{O}^{-
+}0.31CO\mathrm{CH}_40.26C\mathrm{CH}_40.13\mathrm{Mg}^{2+}Mg-2.36
+5.9 L’effet stérique
+
+En 1894, Meyer remarqua qu’une réaction chimique peut être gênée par la présence sur le (ou les) réactif(s) de
+groupements volumineux. Ces derniers que ce soient des hétéroatomes ou des groupements carbonés ramifiés ou
+cycliques engendrent un effet de balayage augmentant la force de la gêne stérique (figure 5.27). Cependant les effets
+stériques ont une influence moins importante que les effets électroniques.
+
+L’effet stérique peut influencer sur la réactivité. Une conséquence en est le contrôle stérique dans l’aboutissement
+d’une réaction chimique afin de faire réagir un réactif sur un site bien précis plus accessible et de bloquer les autres
+sites potentiellement réactifs, afin d’éviter sur ceux-ci une réaction non souhaitée.
+
+Figure 5.275.10 Fil rouge (iv)
+
+Rappel des épisodes précédents :
+
+En 1912, le prix Nobel de Chimie fut attribué à Victor Grignard pour la raison suivante : for the discovery of the
+so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry.
+
+Bref bilan sur le magnésium en tant qu’atome de magnésium ou tant qu’atome intégré dans un organomagnésien.
+
+dans l’atome : tendance à former un ion positif,
+dans l’organomagnésien : apparition sur l’atome de magnésium d’une charge partielle positive δ+ et sur l’atome de
+carbone d’une charge partielle négative δ- ; de plus règle de l’octet non satisfaite donc rôle de solvatation du solvant :
+diéthyléther ou tétrahy-drofurane (ou THF).
+
+Il apparaît donc que l’atome de magnésium a un caractère électrophile (au sens cinétique) ou un comportement en
+tant qu’acide de Lewis (au sens thermodynamique). À partir de cette dernière constatation, le solvant tel un éther ou
+une amine tertiaire agit comme base de Lewis, par son ou ses doublet(s) d’électrons non liants disponibles. Le
+tétrahydrofurane (figure 5.28) exerce un meilleur effet de solvatation grâce à un accès moins encombré de ses
+
+doublets d’électrons non liants. En comparant l’action de ce solvant par rapport à celle du diéthyléther (figure 5.29),
+cela prouve que l’effet stérique l’emporte ici sur l’effet électronique.
+
+Figure 5.28Figure 5.29
+
+Il faut savoir que l’atome de magnésium est classé comme acide dur et que la présence d’une base trop dure atténue
+la réactivité de l’organomagnésien. En conséquence un solvant ayant un comportement de base modérément dure
+permet à l’organomagnésien d’avoir une réactivité améliorée (figure 5.30).
+
+Figure 5.305.11 Épilogue 5
+
+En 1668, La Fontaine écrit dans sa fable Le lièvre et la tortue Rien ne sert de courir il faut partir à point. Après
+une large interprétation n’est-ce pas une allusion à l’antagonisme entre la vitesse et l’énergie. Dans tout mouvement
+l’un ne va pas sans l’autre ; l’énergie crée la vitesse et la vitesse engendre de l’énergie.
+
+Ici cependant ils arrivent à se dissocier et à avoir leur propre vie. Le premier nous parle de mouvement et nous
+propose un résultat abondant à maturation rapide, par temps raisonnable mais ne négligeant pas une aide extérieure.
+Le second allie, étymo-logiquement parlant, la chaleur et la puissance et mène vers un résultat abondant de
+maturation lente, de bonne conservation et de temps plus chaud. Le premier nous révèle ses mutations internes pour
+arriver au but et le second nous présente les protagonistes qui vont mener au terme. Finalement l’un comme l’autre
+font aussi bien appels à leurs propres moyens qu’à des contributions externes. Seule la forme change, respectivement
+pour le premier clivages internes avec interventions réactives adoucissantes et pour le second partenaires
+complémentaires avec contributions techniques chauffantes.
+
+************************************
+IndexA
+
+Acide de Brönsted-Lowry 99, 115, 131 Acide de Lewis 100, 104, 115, 134, 135, 142, 150
+
+Acidité 99, 100
+
+Acylation 100, 116, 139, 150
+
+Addition 116, 117, 120, 122, 152
+
+Addition électrophile 117
+
+Addition hétérolytique 117
+
+Addition homolytique 122
+
+Addition nucléophile 120, 152
+
+Affinité électronique 40, 41, 42, 78, 79, 80
+
+Alcalino-terreux 16, 79
+
+Alcalins 79
+
+Aldolisation 116, 121
+
+Alkylation 100, 116, 136, 138, 141, 151
+
+Approximation de Born-Oppenheimer 34, 45
+
+Approximation de Hückel 66, 67, 96
+
+Approximation orbitalaire 34, 48
+
+Atome hydrogénoïde 22, 32, 33, 34
+
+Aufbauprinzip n° 1 27
+
+Aufbauprinzip n° 2 28
+
+Azote 14, 15, 20 35, 36, 40, 41, 66, 68, 70, 71, 72, 77, 78, 79, 83, 96, 100, 115, 117, 120, 139
+
+B
+
+Base de Brönsted-Lowry 99, 115 Base de Lewis 101 Basicité 99, 100, 101
+
+Blindage 28, 29, 34, 37
+
+Brome 14, 15, 16, 71, 79, 80, 129, 130
+
+C
+
+Carbanion 95
+
+Carbocation 40, 43, 46, 90, 95, 96, 109, 110, 117, 119, 120, 125, 127, 130, 131, 132, 133, 135, 141, 143
+
+Carbone 11, 13, 14, 15, 16, 17, 19, 20, 27, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 46, 48, 52, 54,
+56, 57, 58, 59, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73, 74, 77, 79, 80, 83, 84, 85, 90, 95, 96, 103, 117,
+119, 120, 121, 122, 125, 126, 128, 131, 133, 135, 138, 145, 146, 149, 150, 151, 153, 155
+
+Carboxylation 153
+
+Case quantique 22
+
+Catalyse 143, 146, 148
+
+Catalyse enzymatique 146
+
+Catalyse hétérogène 146
+
+Catalyse homogène 148
+
+Catalyseur 12, 107, 118, 119, 120, 121, 122, 134, 135, 136, 139, 143, 144, 145, 146, 147, 149, 150, 151
+
+Catalyseur de Wilkinson 149
+
+Catalyse Ziegler-Natta 147
+
+Chalcogènes 71, 79
+
+Charge effective 34, 37, 38, 39
+
+Charge électrique partielle 41, 46, 115, 121, 135
+
+Charge formelle 74, 75
+
+Chimisorption 146, 147
+
+Chlore 14, 15, 16, 42, 71, 78, 79, 80, 129, 130
+
+Cinétique 91, 92, 97, 98, 100, 104, 107, 108, 109, 110, 117, 123, 131, 138, 143, 147
+
+Classification de Pearson 101
+
+Complexe activé 109, 110
+
+Condensation 116, 122, 150
+
+Condensation de Claisen 141, 150
+
+Condensation de Thorpe 122
+
+Conjugaison 65, 66, 72
+
+Constante d’écran 37, 38, 40
+
+Contrôle cinétique 107
+
+Contrôle de charge 94
+
+Contrôle orbitalaire 94, 108, 111, 112, 118
+
+Contrôle stérique 103, 108, 112
+
+Contrôle thermodynamique 108
+
+Coordonnées cartésiennes 25
+
+Coordonnées sphériques 25, 31, 33
+
+Copulation 116, 140
+
+Corrélation de spin 29
+
+Couche électronique 21, 22, 27, 29, 30, 69
+
+Courbe de Morse 78
+
+Cristallogènes 71
+
+Crotonisation 116, 127
+
+Cycle catalytique 144, 149
+
+Cycloaddition 108, 116, 118
+
+D
+
+Dégénérescence 22, 40
+
+Délocalisation 65, 66, 68, 73, 95
+
+Déshydratation 116, 125, 127, 140, 142, 146
+
+Déshydrohalogénation 116, 126, 128
+
+Désorption 146
+
+Diazotation 116, 139, 141
+
+Doublet d’électrons liants 76
+
+Doublet d’électrons non liants 66, 87
+
+Dureté 104
+
+E
+
+Ea 78, 79, 92, 93, 98, 107, 109, 110, 111,132, 133, 134, 143
+
+Échelle de Gutmann 115
+
+Échelle de Mulliken 41
+
+Échelle de Parr 93
+
+Échelle de Pauling 41, 42, 80, 84
+
+Échelle de Swain et Scott 93
+
+Effet anti-Markovnikov 123
+
+Effet d’écran 29, 34, 37, 39, 40, 42
+
+Effet électronique 99, 104
+
+Effet inductif 89, 90, 95, 96, 117, 138
+
+Effet Karasch 123
+
+Effet mésomère 90, 100, 133, 138
+
+Effet stérique 103, 104
+
+Électroattracteur 89, 90
+
+Électrodonneur 89, 90
+
+Électrons de valence 69, 70, 74, 80
+
+Électronégativité 41, 42, 46, 63, 72, 73, 74, 75, 80, 83, 84, 89, 90, 102
+
+Électrophilie 93, 94
+
+Élimination 12, 92, 115, 116, 124, 125, 127, 131, 133, 145, 149, 155
+
+Élimination E1 125, 131
+
+Élimination E1bc 125, 127
+
+Élimination E2 92, 127, 133
+
+Énergie cinétique 92, 108, 109, 110
+
+Énergie d’activation 92, 95, 96, 109, 110, 143
+
+Énergie d’ionisation 38, 40, 41, 78, 79, 80
+
+Énergie interne 109
+
+Enthalpie de liaison 51, 98
+
+Enthalpie de réaction 93, 98
+
+Enthalpie libre 99, 109 Entropie 97, 98, 99
+
+E0 102
+
+Époxydation 116, 120
+
+Équation de Schrödinger 24
+
+Équilibre céto-énolique 135, 150
+
+Équilibre de Schlenk 81
+
+État de transition 109, 110, 134
+
+État de valence 35, 39, 48, 56, 58
+
+État fondamental 29, 30, 31, 35, 42, 48, 56, 58
+
+Éthérification 116, 134
+
+F
+
+Fil rouge 16, 42, 80, 103, 150, 155
+
+Fluor 14, 15, 16, 38, 41, 71, 80, 83
+
+Fonction d’onde 21, 24, 25, 32, 33, 48, 50
+
+Force de Van der Waals 36, 38, 42, 86, 87
+
+Formes de résonance 72, 74, 90
+
+Formule de Von Weizsäcker 36
+
+G
+
+Géométrie 4, 31, 39, 42, 43, 69, 70, 76, 77, 78, 89, 90, 95, 123
+
+Géométrie de Gillespie 69, 95
+
+H
+
+Halogénation 116, 118, 119, 123, 130, 131, 134, 135, 136, 138
+
+Halogène 14, 80, 117, 118, 119, 123, 130, 135, 138, 144, 151
+
+Hybridation 48, 55, 57, 58, 61, 62, 64, 84, 95
+
+Hybridation sp2 58, 64
+
+Hybridation sp3 95
+
+Hybridation sp 61
+
+Hydratation 116, 117, 143
+
+Hydrogénation 74, 116, 121, 146, 147, 149
+
+Hydrogène 13, 14, 15, 16, 22, 27, 32, 33, 34, 36, 41, 46, 49, 50, 57, 64, 70, 71, 72, 83, 87, 88, 89, 114, 115,
+117, 121, 122, 131, 146, 150
+
+Hydrohalogénation 116, 117, 123
+
+Hydrolyse 116, 121, 132, 134, 149, 151, 152, 153, 154
+
+I
+
+Index 159
+
+Initiations 123, 129, 130
+
+Interaction de Debye 85, 86, 87, 114
+
+Interaction de Keesom 85, 86, 87
+
+Interaction de London 47, 85, 86, 87
+
+Interaction spin-orbite 30
+
+Intermédiaire 46, 73, 80, 90, 93, 96, 100, 109, 110, 114, 115, 117, 118, 125, 126, 127, 131, 132, 135, 136,
+138, 146
+
+Intermédiaire de Wheland 96, 135
+
+Inversion de Walden 133
+
+Iode 14, 15, 16, 71, 80, 119
+
+L
+
+Liaison covalente 35, 45, 46, 48, 50, 51, 57, 58, 61, 62, 63, 68, 69, 70, 71, 72, 74, 77, 78, 83, 84, 85, 86, 89,
+93, 107, 113, 114, 123, 146
+
+Liaison covalente double 72, 78
+
+Liaison covalente simple 51, 72, 78
+
+Liaison covalente triple 61, 62, 72
+
+Liaison hydrogène 71, 87, 88, 89, 114, 115, 121, 131
+
+Liaison ionique 46, 78
+
+Liaison π 47, 54, 58, 59
+
+Liaison σ 47, 58, 59, 61, 141
+
+Loi d’Arrhenius 107
+
+M
+
+Magnésium 16, 42, 79, 80, 89, 103, 104, 150, 151, 154, 155
+
+Mécanique ondulatoire 21, 23, 25, 26
+
+Mécanique quantique 20, 21, 25, 26
+
+Mécanisme 91, 97, 108, 109, 113, 114, 116, 118, 120, 125, 126, 127, 129, 131, 132, 133, 141, 146, 148, 152
+
+Mécanisme Eley-Rideal 145
+
+Mécanisme Langmuir-Hinshelwood 146
+
+Mésomérie 65, 66, 72
+
+Méthode CLOA ou LCAO 48
+
+Méthode de Clementi et Raimondi 38
+
+Méthode de Slater 34, 37, 38, 39
+
+Méthode de Zérévitinov 151
+
+Méthode VSEPR 76
+
+Modèle de Bohr 20, 31, 32
+
+Modèle de Rutherford 14, 19
+
+Mollesse 101, 115
+
+Moment dipolaire 21, 85
+
+Moment dipolaire induit 85
+
+N
+
+Nickel de Raney 146
+
+Nitration 116, 136, 139
+
+Niveau d’énergie 20, 21, 23, 24, 26, 51, 54, 62
+
+Nombre quantique 21, 22, 26, 27, 28, 30, 31, 77
+
+Nombre quantique azimutal 21, 30, 31
+
+Nombre quantique magnétique 22
+
+Nombre quantique principal 21, 26, 27, 31, 77
+
+Nombre quantique secondaire 22, 26, 28, 30
+
+Nombre quantique tertiaire 26, 31
+
+Notation de Russell-Saunders 30
+
+Nuage électronique 24, 25, 86
+
+Nucléophilie 93, 94
+
+O
+
+Orbitale antiliante 50, 51, 60, 66, 67, 88
+
+Orbitale atomique 23, 24, 25, 26, 27, 29, 30, 47, 48, 49, 66
+
+Orbitale atomique d 33
+
+Orbitale atomique p 32, 33
+
+Orbitale atomique s 31
+
+Orbitale BV 41, 56, 66, 67, 86, 88, 94, 111, 112, 113
+
+Orbitale frontière 41, 42, 60, 66, 67, 94, 111, 112
+
+Orbitale HO 53, 55, 56, 63, 66, 67,68, 86, 88, 91, 93, 94, 95, 99, 111, 112, 113, 120, 122, 127, 131, 134, 141,
+144, 149
+
+Orbitale liante 50, 51, 56, 60, 66, 67, 68
+
+Orbitale moléculaire 48, 49, 51, 53, 54, 55, 56, 60, 63, 68, 86, 111, 112
+
+Orbitale non liante 51, 68, 88
+
+Ordre de liaison 54, 56, 62
+
+Ordre global 91, 92
+
+Ordres partiels 91
+
+Organomagnésien 80, 81, 103, 104, 150, 151, 152, 153, 154
+
+Orientation 22, 26, 85, 108, 113
+
+Oxosynthèse 116, 119, 120
+
+Oxosynthèse de Reppe 120
+
+Oxosynthèse de Roelen 119
+
+Oxydant 102
+
+Oxydation 102, 116, 121, 147, 149, 152, 155
+
+Oxydo-réduction 102
+
+Oxygène 14, 15, 35, 36, 40, 41, 42, 46, 63, 66, 70, 71, 72, 73, 74, 75, 77, 79, 80, 83, 85, 88, 89, 96, 100, 115,
+117, 118, 120, 121
+
+P
+
+Palladium de Lindlar 147
+
+Parité 52, 68, 112
+
+Phosphore 15, 16, 71
+
+Plan nodal 25, 33, 39, 50, 54
+
+Pnictogène 71
+
+Polarisabilité 41, 85, 86, 118
+
+Polarisation 85, 86, 99, 113, 120
+
+Polarité 83, 84, 85
+
+Polymérisation 97, 147
+
+Postulat de Born 25
+
+Potentiel standard 102
+
+Principe de construction n° 1 27
+
+Principe de construction n° 2 28
+
+Principe de Pauli 30, 31, 35, 47, 48, 50, 87
+
+Principe d’Heisenberg 25
+
+Procédé Monsanto 149
+
+Promotion de valence 57
+
+Propagation 123, 129, 130
+
+R
+
+Racémisation 117, 131
+
+Radical 96, 109, 114, 122, 123, 130, 147
+
+Rayon atomique 36, 40
+
+Rayon covalent 36, 37, 38, 41, 42
+
+Rayon de Bohr 32
+
+Rayon de Van der Waals 36, 38, 42
+
+Rayon ionique 101, 102
+
+Réactif de Grignard 16, 42, 80
+
+Réaction de Diels-Alder 118
+
+Réaction de Friedel et Crafts 136
+
+Réaction de Heck 144
+
+Réaction de Kumada 163
+
+Réaction de Prilezhaev 120
+
+Réaction de Wijs 119
+
+Réaction de Williamson 134
+
+Réaction d’Hofmann 128
+
+Réaction endoénergétique 109
+
+Réaction endothermique 110
+
+Réaction exoénergétique 109
+
+Réaction exothermique 110
+
+Réaction hétérolytique 113
+
+Réaction homolytique 113, 114
+
+Réaction radicalaire 114
+
+Réarrangement 131, 135, 141, 147
+
+Réarrangement de Claisen 141, 150
+
+Réarrangement de Wagner-Meerwein 141
+
+Réarrangement sigmatropique 141
+
+Recouvrement frontal 57, 59, 61
+
+Recouvrement latéral 59, 61
+
+Réducteur 102
+
+Réduction 102, 116, 121, 146, 149, 155
+
+Régiosélectivité 117, 119, 121, 123, 126, 127, 128, 130, 135, 138
+
+Règle de Hückel 66, 96
+
+Règle de Klechkowski 27, 28, 39
+
+Règle de l’octet 69, 70, 73, 80, 95, 100, 103, 150
+
+Règle de Madelung 27
+
+Règle de Markovnikov 117, 119, 123, 149
+
+Règle de Zaïtsev 127, 128
+
+Règle du duet 51, 70, 72, 79
+
+Règles de Holleman 138
+
+Règles de Hund 29, 30
+
+Répartition électronique 21, 24, 29, 30, 35
+
+Résonance 62, 64, 66, 72, 73, 74, 75, 90, 96, 97, 100, 122, 125, 127, 139, 142
+
+S
+
+Saponification 91, 149
+
+Solvant 80, 81, 99, 103, 104, 107, 114, 115, 118, 121, 123, 131, 133, 138, 146, 149, 150
+
+Solvant aprotique 133
+
+Solvant polaire aprotique 133,
+
+Solvant polaire protique 133
+
+Solvant protique 133
+
+Soufre 15, 16, 39, 70, 71, 79, 88, 115, 137
+
+Sous-couche 22, 23, 27, 28, 29, 30
+
+Spin 22, 29, 30, 31, 35, 47, 50, 160, 161
+
+Stabilisation 54, 55, 65, 67, 97, 100
+
+Stéréosélectivité 118, 121, 126, 128,147
+
+Stéréospécificité 118, 141
+
+Structure canonique 72, 73, 74
+
+Structure de Lewis 69, 70, 76, 93
+
+Substitution 12, 92, 96, 108, 113, 115, 116, 127, 129, 130, 132, 133, 135, 138,139, 147, 149, 151, 155
+
+Substitution électrophile 116, 135, 138, 139,151
+
+Substitution hétérolytique 130
+
+Substitution homolytique 129
+
+Substitution nucléophile 92, 108, 113, 116, 130, 138, 149, 15
+
+Substitution nucléophile SN1 92, 108, 130
+
+Substitution nucléophile SN2 108, 113, 132
+
+Sulfonation 116, 137
+
+T
+
+Tableau périodique des éléments 15, 72, 78
+
+Tautomérie 150
+
+Terme spectroscopique 30
+
+Terminaison 123, 130, 148
+
+Tétraèdre 57, 77
+
+Théorie du doublet électronique 47
+
+Théorie du lien de valence 57, 63, 72
+
+Thermodynamique 97, 98, 99, 100, 104, 108, 109, 160
+
+Transposition 12, 115, 141, 142, 143, 150
+
+Transposition benzilique 143
+
+Transposition de Fries 142
+
+Transposition pinacolique 142
+
+U
+
+Ultraviolet 96, 123, 129, 130 V
+
+Valence 35, 39, 43, 47, 48, 50, 56, 57, 58, 63, 69, 70, 71, 72, 74, 76, 79, 80
+
+Vitesse instantanée 91
+
+
